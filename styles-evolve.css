@@ -520,32 +520,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .price-line small { display: block; font-family: var(--font-sans); font-weight: 400; font-size: var(--t-small); color: var(--slate); margin-top: var(--s-2); }
 
-/* --- founder ------------------------------------------------------------ */
-
-.founder-grid { display: grid; grid-template-columns: 180px 1fr; gap: var(--s-5); align-items: start; }
-@media (max-width: 760px) { .founder-grid { grid-template-columns: 1fr; justify-items: center; text-align: center; } }
-
-.founder-portrait { display: flex; flex-direction: column; align-items: center; gap: var(--s-2); }
-.founder-portrait-frame {
-  width: 180px; height: 180px;
-  border: 1.5px solid var(--ink);
-  padding: 3px;
-}
-.founder-portrait-frame > * {
-  display: flex; align-items: center; justify-content: center;
-  width: 100%; height: 100%;
-  background: var(--surface);
-  overflow: hidden;
-}
-.founder-portrait-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.founder-initials {
-  font-family: var(--font-sans);
-  font-size: 2.75rem;
-  font-weight: 800;
-  color: var(--ink);
-}
-.founder-email { font-size: var(--t-small); }
-
 /* --- footer ------------------------------------------------------------ */
 
 .site-foot { border-top: 1px solid var(--grout); padding: var(--s-6) 0 var(--s-5); background: var(--paper); }
