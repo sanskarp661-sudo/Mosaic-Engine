@@ -275,12 +275,27 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .nav-cta:hover { background: var(--violet-light); }
 
+/* --- hex/circuit motif: recurring corner decoration --------------------- */
+
+.hex-motif {
+  position: absolute;
+  width: 150px; height: 125px;
+  pointer-events: none;
+  color: var(--cyan);
+  opacity: 0.5;
+  z-index: 0;
+}
+.inverted .hex-motif { opacity: 0.3; }
+@media (max-width: 640px) { .hex-motif { width: 100px; height: 84px; } }
+
 /* --- hero: real product shot, offset frame + corner tab ----------------- */
 
-.hero { padding: var(--s-6) 0 var(--s-5); }
+.hero { position: relative; overflow: hidden; padding: var(--s-6) 0 var(--s-5); }
+.hero > .wrap { position: relative; z-index: 1; }
 .hero-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: var(--s-6); align-items: center; }
-.hero h1 { font-size: var(--t-display); margin-bottom: var(--s-4); max-width: 13ch; }
+.hero h1 { font-size: var(--t-display); margin-bottom: var(--s-4); max-width: 15ch; }
 .hero h1 .accent { color: var(--cyan); }
+.hero h1 em { font-style: italic; color: var(--cyan); }
 .hero .lead { font-size: 1.0625rem; }
 @media (max-width: 980px) {
   .hero-grid { grid-template-columns: 1fr; }
@@ -329,6 +344,33 @@ ul { margin: 0; padding: 0; list-style: none; }
   .hero-media-tab { font-size: 0.75rem; padding: 10px 14px; }
 }
 
+/* floating capability badges over the hero shot */
+.hero-badge {
+  position: absolute;
+  display: flex; align-items: center; gap: 8px;
+  background: var(--surface);
+  border: 1px solid var(--ink);
+  padding: 9px 14px;
+  font-family: var(--font-sans); font-weight: 800; font-size: 0.75rem;
+  color: var(--ink);
+  box-shadow: 5px 5px 0 0 var(--cyan);
+  z-index: 3;
+  white-space: nowrap;
+}
+.hero-badge svg { width: 16px; height: 16px; color: var(--brass); flex-shrink: 0; }
+.hero-badge--1 { top: -16px; right: 26px; }
+.hero-badge--2 { bottom: 86px; left: -20px; }
+.hero-badge--3 { top: 46%; right: -14px; }
+@media (max-width: 760px) {
+  .hero-badge--1 { right: 10px; }
+  .hero-badge--3 { right: 10px; }
+}
+@media (max-width: 560px) { .hero-badge { display: none; } }
+
+.inverted .hero-media::before,
+.inverted .hero-media-frame { border-color: rgba(236,236,234,0.35); }
+.inverted .hero-media-tab { background: var(--cyan); color: var(--ink); }
+
 /* --- commitments / stats strip ------------------------------------------ */
 
 .commitments {
@@ -351,13 +393,18 @@ ul { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 760px) { .commitments { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 480px) { .commitments { grid-template-columns: 1fr; } }
 
+.inverted .commitments { border-top-color: rgba(236,236,234,0.3); }
+.inverted .commitments li { color: #C7DAD8; }
+.inverted .commitments li strong { color: var(--cyan); }
+
 /* --- capability grid (bento cards, replaces the old hairline list) ------ */
 
 .pillar-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: var(--s-4);
 }
+@media (max-width: 980px) { .pillar-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 760px) { .pillar-grid { grid-template-columns: 1fr; } }
 
 .pillar {
@@ -394,6 +441,33 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding-top: var(--s-3); border-top: 1px solid var(--grout); margin-top: auto;
 }
 .pillar-inc .link { text-transform: none; letter-spacing: normal; }
+
+/* tag-list + arrow link variant (homepage capability cards) */
+.pillar-tags {
+  margin-top: auto; padding-top: var(--s-3); border-top: 1px solid var(--grout);
+}
+.pillar-tags li {
+  position: relative; padding-left: 16px;
+  font-family: var(--font-sans); font-size: 0.8125rem; color: var(--slate);
+  line-height: 1.9;
+}
+.pillar-tags li::before {
+  content: ""; position: absolute; left: 0; top: 9px;
+  width: 6px; height: 6px; background: var(--cyan);
+}
+
+.link-arrow {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin-top: var(--s-3);
+  font-family: var(--font-sans); font-weight: 800; font-size: 0.875rem;
+  color: var(--amber);
+  text-decoration: none;
+}
+.link-arrow .arrow-icon { width: 14px; height: 14px; transition: transform 150ms ease; }
+.link-arrow:hover { color: var(--amber-dark); }
+.link-arrow:hover .arrow-icon { transform: translateX(3px); }
+.inverted .link-arrow { color: var(--paper); }
+.inverted .link-arrow:hover { color: var(--cyan); }
 
 /* --- cards (why-us: hairline list; demo builds: bordered cards) --------- */
 
@@ -446,8 +520,28 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .card-media svg { width: 28px; height: 28px; opacity: 0.5; }
 .card-media.has-img { padding: 0; border-bottom: 1px solid var(--grout); display: block; min-width: 0; overflow: hidden; }
-.card-media.has-img img { width: 100%; height: 100%; min-width: 0; object-fit: cover; object-position: top left; display: block; transition: transform 450ms cubic-bezier(.22,.9,.3,1); }
-.cards-3 .card:hover .card-media.has-img img { transform: scale(1.04); }
+.card-media.has-img img {
+  width: 100%; height: 100%; min-width: 0; object-fit: cover; object-position: top left; display: block;
+  filter: grayscale(1) contrast(1.05);
+  transition: transform 450ms cubic-bezier(.22,.9,.3,1), filter 350ms ease;
+}
+.cards-3 .card:hover .card-media.has-img img { transform: scale(1.04); filter: grayscale(0); }
+
+/* --- portfolio filter tabs ----------------------------------------------- */
+
+.filter-tabs { display: flex; gap: var(--s-2); flex-wrap: wrap; margin: var(--s-5) 0 var(--s-4); }
+.filter-tab {
+  font-family: var(--font-sans); font-size: 0.8125rem; font-weight: 700;
+  padding: 9px 18px;
+  border: 1px solid var(--grout);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+.filter-tab:hover { border-color: var(--brass); }
+.filter-tab.active { background: var(--brass); border-color: var(--brass); color: var(--paper); }
+.cards-3 .card[hidden] { display: none; }
 
 /* --- process: connected timeline (replaces the plain 4-col hairline row) */
 
