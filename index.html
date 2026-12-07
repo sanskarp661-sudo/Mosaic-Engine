@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-IN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,9 +13,7 @@
 <link rel="icon" href="favicon.svg?v=4" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="styles-evolve.css?v=16">
-<script>document.documentElement.classList.add('js')</script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,603 +25,534 @@
   "address": { "@type": "PostalAddress", "addressLocality": "Gurugram", "addressRegion": "Haryana", "addressCountry": "IN" }
 }
 </script>
+<style>
+/* VOICE: confident, founder-direct studio; calm surfaces, precise detail.
+   IDEA: a mosaic — separate tiles that lock together into one engine.
+   PICTURE: an animated tile mosaic that assembles, flips and feeds live "engine" cards.
+   COLOUR+TYPE: neutral #F4F1EA dominant, deep teal for text and two dark bands, terracotta accent; Archivo + Instrument Serif italic.
+   LAYOUT: sticky glass nav, hash-routed pages, full-bleed bands, oversized wordmark footer. */
+:root{color-scheme:light dark;--bg:light-dark(#F4F1EA,#1B2F2E);--bg2:light-dark(#EDE8DF,#23403F);--card:light-dark(#FAF8F3,#284A49);--ink:light-dark(#1B2F2E,#F4F1EA);--mut:light-dark(#406E6D,#C6C1B9);--line:light-dark(rgba(27,47,46,.13),rgba(244,241,234,.13));--tc:light-dark(#C97442,#E7AC71);--tc2:#E7AC71;--sand:#F0BE92;--teal:#1B2F2E;--teal2:#284A49;--tealT:#406E6D;--cream:#F4F1EA;--serif:'Instrument Serif',Georgia,serif;--sans:'Archivo',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--ease:cubic-bezier(.2,.7,.1,1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}h1,h2,h3{font-weight:500;letter-spacing:-.035em;line-height:1.02;margin:0;text-wrap:balance}
+em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--tc)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(5vw,18px)}.band{padding:clamp(48px,5.5vw,84px) 0}
+.lab{font:500 13px var(--sans);color:var(--mut);display:inline-flex;gap:10px;align-items:center}.lab::before{content:"";width:7px;height:7px;border-radius:2px 7px 2px 2px;background:var(--tc2)}
+.btn{display:inline-flex;align-items:center;gap:14px;padding:5px 5px 5px 18px;min-height:40px;border-radius:99px;font:500 13.5px var(--sans);border:1px solid transparent;cursor:pointer;transition:transform .3s var(--ease),background .3s}
+.btn i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;transition:transform .35s var(--ease)}.btn:hover i{transform:rotate(45deg)}.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--tc2);color:#1B2F2E}.btn.p i{background:#1B2F2E;color:var(--sand)}.btn.d{background:var(--ink);color:var(--bg)}.btn.d i{background:var(--tc2);color:#1B2F2E}.btn.o{border-color:var(--line);color:var(--ink)}.btn.o i{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--tc2);outline-offset:3px}
+[data-r]{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}[data-r].in{opacity:1;transform:none}
+.slot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s,transform 1.2s cubic-bezier(.2,.7,.1,1)}.slot.ok{opacity:1}.sart,.brw,.art{position:relative}.brw .slot{top:38px;height:calc(100% - 38px);object-position:top}.photo{position:absolute;inset:0;border-radius:30px;overflow:hidden}.photo .slot.ok{animation:kb 14s ease-in-out infinite alternate}@keyframes kb{to{transform:scale(1.06)}}.svc:hover .slot,.pj:hover .slot{transform:scale(1.05)}
+.dark{--bg:#1B2F2E;--bg2:#23403F;--card:#23403F;--ink:#F4F1EA;--mut:#C6C1B9;--line:rgba(244,241,234,.14);--tc:#E7AC71;background:var(--bg);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-r]{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="legL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#406E6D"/><stop offset="1" stop-color="#2B4A49"/></linearGradient><linearGradient id="legR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A4948"/><stop offset="0.55" stop-color="#3C6867"/><stop offset="1" stop-color="#427170"/></linearGradient><linearGradient id="fold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#284544"/><stop offset="1" stop-color="#33595A"/></linearGradient><linearGradient id="band" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3A6665"/><stop offset="1" stop-color="#4C7A79"/></linearGradient><linearGradient id="org" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C26838"/><stop offset="1" stop-color="#E28C57"/></linearGradient></defs><symbol id="me-logo" viewBox="0 0 382 326"><g transform="translate(-75,-56)"><path d="M377 56 H425 A32 32 0 0 1 457 88 V362 A20 20 0 0 1 437 382 H377 Z" fill="url(#legR)"/><path d="M205 256 C230 264 260 258 298 228 C330 202 355 178 377 157 V231 C345 270 310 300 262 301 C240 301 222 290 205 262 Z" fill="url(#org)"/><path d="M160 56 H182 L272 141 L290 150 L250 225 L160 226 Z" fill="url(#fold)"/><path d="M160 200 C185 202 205 194 225 181 C245 167 260 150 272 138 C300 108 325 78 345 64 C355 58 365 56 380 56 H425 A32 32 0 0 1 457 88 V145 C432 128 405 136 380 162 C350 192 325 214 300 236 C270 260 248 270 222 268 C195 266 180 245 160 228 Z" fill="url(#band)"/><path d="M107 56 H163 V382 H97 A22 22 0 0 1 75 360 V88 A32 32 0 0 1 107 56 Z" fill="url(#legL)"/></g></symbol></svg>
 
-<header class="site-head">
-  <div class="wrap head-inner">
-    <a class="brand" href="index.html" aria-label="Mosaic Engine home">
-      <img class="brand-mark" src="brand-icon.svg?v=1" alt="" width="33" height="28">
-      <span>mosaic engine</span>
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="nav" id="site-nav" aria-label="Main">
-      <a href="services.html">Services</a>
-      <a href="work.html">Work</a>
-      <a href="about.html">About</a>
-      <a class="nav-cta" href="contact.html">Book the audit</a>
-    </nav>
+<style>
+.nav{position:sticky;top:0;z-index:50;background:rgba(27,47,46,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+.nav.sc{box-shadow:0 10px 30px -20px rgba(27,47,46,.4)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font:600 16.72px var(--sans);letter-spacing:-.03em}.logo em{font-size:17.42px}
+.logo svg{width:30px;height:26px;flex:none}
+.links{display:flex;gap:2px;padding:4px;border:1px solid var(--line);border-radius:99px;position:relative}
+.links a{position:relative;z-index:1;padding:8px 15px;border-radius:99px;font:500 14px var(--sans);color:var(--mut);transition:color .3s}.links a.on{color:var(--bg)}
+.pill{position:absolute;top:4px;height:calc(100% - 8px);border-radius:99px;background:var(--ink);transition:left .45s var(--ease),width .45s var(--ease)}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:99px;width:46px;height:46px;color:var(--ink);cursor:pointer}
+@media(max-width:900px){.links{position:absolute;top:62px;left:16px;right:16px;flex-direction:column;background:var(--card);border-radius:20px;padding:8px;display:none}.links.open{display:flex}.pill{display:none}.links a.on{color:var(--tc)}.menu{display:grid;place-items:center}.nav .btn{display:none}}
+</style>
+<header class="nav dark" id="nav"><div class="wrap">
+ <a href="#home" class="logo" aria-label="Mosaic Engine home"><svg viewBox="0 0 382 326" aria-hidden="true"><use href="#me-logo"/></svg><span>Mosaic Engine</span></a>
+ <nav class="links" id="links"><span class="pill" id="pill"></span><a href="#home" data-p="home">Home</a><a href="#services" data-p="services">Services</a><a href="#work" data-p="work">Work</a><a href="#about" data-p="about">About</a><a href="#blog" data-p="blog">Blog</a><a href="#contact" data-p="contact">Contact</a></nav>
+ <a class="btn p" href="#contact">Book the audit<i>↗</i></a>
+ <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></header>
+
+<style>
+.page{display:none}.page.show{display:block;animation:pg .8s var(--ease)}@keyframes pg{from{opacity:0;transform:translateY(18px)}}
+.hero{padding:clamp(48px,7vw,96px) 0 clamp(40px,5vw,72px);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(30.27px,4.2vw,60.54px);letter-spacing:-.05em;line-height:.95;margin:22px 0 26px}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}.w>span{display:inline-block;transform:translateY(105%);animation:up 1s var(--ease) forwards;animation-delay:calc(.25s + var(--i)*.08s)}@keyframes up{to{transform:none}}
+.lead{font-size:clamp(14px,1.03vw,13.07px);color:var(--mut);max-width:34em;margin:0 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:13px;color:var(--mut)}.trust span::before{content:"✓ ";color:var(--tc)}
+.fade{opacity:0;animation:fi .9s var(--ease) forwards;animation-delay:var(--d)}@keyframes fi{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.stage{position:relative;aspect-ratio:1/1.08;max-height:480px}
+.mos{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:8px;background:var(--teal);border-radius:30px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(27,47,46,.55)}
+.t{border-radius:8px;animation:tile .9s var(--ease) both;animation-delay:calc(.4s + var(--i)*.035s);transition:background .8s,border-radius .8s}
+@keyframes tile{from{opacity:0;transform:scale(.4) rotate(-12deg)}to{opacity:1;transform:none}}
+.t.q1{border-radius:8px 100% 8px 8px}.t.q2{border-radius:8px 8px 8px 100%}.t.q3{border-radius:100% 8px 8px 8px}.t.q4{border-radius:8px 8px 100% 8px}.t.fl{animation:flip .9s var(--ease) both;animation-delay:0s}@keyframes flip{50%{transform:rotateY(90deg) scale(.9)}}
+.glass{position:absolute;background:rgba(27,47,46,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--cream);border:1px solid rgba(244,241,234,.14);border-radius:18px;padding:16px 18px;box-shadow:0 30px 50px -24px rgba(0,0,0,.5);opacity:0}
+.g1{left:-6%;top:9%;width:min(250px,62%);animation:sl 1s var(--ease) 1.7s forwards,fl 6s ease-in-out 2.7s infinite}
+.g2{right:-4%;bottom:8%;width:min(250px,60%);animation:su 1s var(--ease) 2.1s forwards,fl 7s ease-in-out 3.1s infinite reverse}
+@keyframes sl{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}@keyframes su{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}@keyframes fl{50%{translate:0 -10px}}
+.glass small{font:11px var(--mono);color:#C6C1B9;display:flex;gap:8px;align-items:center}.glass b{display:block;font-weight:500;margin:6px 0 4px}.glass p{margin:0;font-size:13px;color:#C6C1B9;line-height:1.45}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--tc2);box-shadow:0 0 0 0 rgba(231,172,113,.7);animation:pu 1.4s infinite}@keyframes pu{70%{box-shadow:0 0 0 9px rgba(231,172,113,0)}100%{box-shadow:0 0 0 0 rgba(231,172,113,0)}}
+.bars{display:flex;align-items:flex-end;gap:6px;height:56px;margin-top:10px}.bars i{flex:1;border-radius:4px;background:rgba(244,241,234,.3);height:var(--h);transform:scaleY(0);transform-origin:bottom;animation:gr .8s var(--ease) forwards;animation-delay:calc(2.6s + var(--i)*.09s)}.bars i:last-child{background:var(--tc2)}@keyframes gr{to{transform:none}}
+.link{position:absolute;inset:0;pointer-events:none}.link path{stroke-dasharray:600;stroke-dashoffset:600;animation:dr 1.2s var(--ease) 2.5s forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.chip{position:absolute;padding:7px 13px;border-radius:99px;font-size:13px;color:var(--cream);background:rgba(27,47,46,.6);border:1px solid rgba(244,241,234,.18);backdrop-filter:blur(8px);opacity:0;animation:pop .6s var(--ease) forwards,fl 5s ease-in-out infinite;animation-delay:var(--d),calc(var(--d) + .6s)}@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@media(max-width:520px){.glass{padding:12px 14px}.glass b{font-size:14px}.glass p{display:none}.chip{font-size:12px}.chip[style*="top:46%"]{top:34%!important}.bars{height:40px}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:520px;width:100%;margin:0 auto}.g1{left:2%}.g2{right:2%}}
+.marq{border-block:1px solid var(--line);background:var(--bg);overflow:hidden;padding:18px 0;white-space:nowrap}.marq div{display:inline-flex;gap:36px;align-items:center;animation:mq 32s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.marq span{font:500 clamp(16px,1.7vw,21px) var(--sans);letter-spacing:-.03em}.marq span:nth-child(4n+3){font:italic 400 clamp(19px,2vw,25px) var(--serif);color:var(--mut)}.marq b{width:9px;height:9px;border-radius:2px 9px 2px 2px;background:var(--tc2)}
+</style>
+<main class="page" id="p-home">
+<section class="hero dark"><div class="wrap">
+ <div>
+  <span class="lab fade" style="--d:.1s">Gurugram, India · Founder-led studio</span>
+  <h1 id="h1">We build what your business <em>runs on.</em></h1>
+  <p class="lead fade" style="--d:1s">Your website, app, ERP, marketing engine and AI automation — built by one team and connected so they behave as a single operation, not five tools your people hold together.</p>
+  <div class="ctas fade" style="--d:1.25s"><a class="btn p" href="#contact">Book a free 30-minute systems audit<i>↗</i></a><a class="btn o" href="#services">See how it fits together<i>↗</i></a></div>
+  <div class="trust fade" style="--d:1.45s"><span>Fixed scope, fixed price</span><span>You own everything</span><span>Working software in 3 months</span></div>
+ </div>
+ <div class="stage" aria-hidden="true">
+  <div class="mos" id="mos"></div>
+  <svg class="link" viewBox="0 0 100 108" preserveAspectRatio="none"><path d="M36 24 C 64 26, 46 66, 70 80" fill="none" stroke="#E7AC71" stroke-width=".5" vector-effect="non-scaling-stroke" style="stroke-width:2px"/></svg>
+  <div class="glass g1"><small><span class="dot"></span>LIVE · SUN 02:04 AM</small><b>New lead qualified on WhatsApp</b><p>Routed to ERP as an opportunity. Follow-up scheduled.</p></div>
+  <div class="glass g2"><small>MONDAY REPORT</small><b>Revenue, with its source</b><div class="bars"><i style="--h:34%;--i:0"></i><i style="--h:52%;--i:1"></i><i style="--h:40%;--i:2"></i><i style="--h:66%;--i:3"></i><i style="--h:58%;--i:4"></i><i style="--h:80%;--i:5"></i><i style="--h:100%;--i:6"></i></div></div>
+  <span class="chip" style="right:6%;top:4%;--d:2.7s">ERP</span><span class="chip" style="left:8%;bottom:34%;--d:2.9s">AI Automation</span><span class="chip" style="right:10%;top:46%;--d:3.1s">Marketing</span>
+ </div>
+</div></section>
+<div class="marq dark" aria-hidden="true"><div id="mq"></div></div>
+
+<style>
+.stats{display:grid;grid-template-columns:1.1fr repeat(3,1fr);gap:0}.stats>div{padding:8px 28px;border-left:1px solid var(--line)}.stats>div:first-child{border:0;padding-left:0}
+.num{font:400 clamp(49.54px,6.19vw,82.56px)/1 var(--serif);letter-spacing:-.03em;display:flex;align-items:baseline;gap:6px}.num em{font-size:.32em}
+.stats p{color:var(--mut);font-size:15px;margin:8px 0 0;max-width:22em}.stats h3{font-size:19.01px;margin-top:14px}
+@media(max-width:860px){.stats{grid-template-columns:1fr 1fr;gap:28px 0}.stats>div:nth-child(3){border:0;padding-left:0}}
+@media(max-width:520px){.stats{grid-template-columns:1fr}.stats>div{border:0;padding-left:0}}
+</style>
+<section class="band dark" style="padding-block:clamp(56px,6vw,96px)"><div class="wrap stats">
+ <div data-r><span class="lab">Built to run</span><h3>Commitments written into every quote.</h3></div>
+ <div data-r style="--d:.1s"><div class="num"><span data-c="3">0</span><em>months</em></div><p>to working software — not a mockup.</p></div>
+ <div data-r style="--d:.2s"><div class="num"><span data-c="100">0</span><em>%</em></div><p>yours: the code, hosting, domain and every account.</p></div>
+ <div data-r style="--d:.3s"><div class="num"><span data-c="2">0</span><em>weeks</em></div><p>between progress check-ins you can click through.</p></div>
+</div></section>
+
+<style>
+.prob{background:var(--bg2)}.prob h2{font-size:clamp(24.77px,3.85vw,52.29px);max-width:16em}
+.pgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);margin-top:56px}
+.quote{font:italic 400 clamp(17.89px,1.79vw,23.39px)/1.18 var(--serif);margin:0}
+.sym{border-top:1px solid var(--line)}.sym div{display:flex;gap:22px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font:500 clamp(14px,1.17vw,14.45px) var(--sans);letter-spacing:-.02em;position:relative}
+.sym s{text-decoration:none;flex:1;background:linear-gradient(var(--tc2),var(--tc2)) no-repeat 0 55%/0 2px;transition:background-size 1s var(--ease) .4s}.sym .in s{background-size:100% 2px}
+.sym small{font:500 12px var(--sans);color:var(--tc)}
+@media(max-width:760px){.pgrid{grid-template-columns:1fr}}
+</style>
+<section class="band prob"><div class="wrap">
+ <span class="lab" data-r>The problem</span>
+ <h2 data-r style="margin-top:20px">Most businesses don’t have a technology problem. They have a <em>disconnection</em> problem.</h2>
+ <div class="pgrid">
+  <div data-r><p class="quote">“The real cost isn’t the software. It’s the hours your team spends being the integration.”</p><p style="color:var(--mut);margin-top:18px">Every tool works. Nothing works together.</p></div>
+  <div class="sym">
+   <div data-r><s>The website doesn’t talk to the CRM.</s><small>Disconnected</small></div>
+   <div data-r style="--d:.1s"><s>Orders get re-typed into a spreadsheet.</s><small>Disconnected</small></div>
+   <div data-r style="--d:.2s"><s>Leads sit unanswered for six hours.</s><small>Disconnected</small></div>
+   <div data-r style="--d:.3s"><s>Ad spend goes out with no reliable read on what came back.</s><small>Disconnected</small></div>
   </div>
-</header>
+ </div>
+</div></section>
 
-<main id="main">
+<style>
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-bottom:34px}.head h2{font-size:clamp(26.14px,3.85vw,55.04px);margin-top:18px;max-width:11em}.head p{color:var(--mut);max-width:24em;margin:0 0 18px}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.svc{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:12px;transition:transform .5s var(--ease),box-shadow .5s;transform-style:preserve-3d}
+.svc.big{grid-column:span 3}.svc:hover{box-shadow:0 30px 60px -36px rgba(27,47,46,.45)}
+.svc .top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mut)}.svc .top i{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;transition:.4s var(--ease)}.svc:hover .top i{background:var(--tc2);color:#1B2F2E;transform:rotate(45deg);border-color:transparent}
+.art{height:132px;border-radius:16px;background:var(--bg2);overflow:hidden;position:relative}.big .art{height:180px}.art svg{width:100%;height:100%}
+.svc h3{font-size:clamp(16.51px,1.58vw,22.02px)}.svc p{margin:0;color:var(--mut);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}.tags span{font-size:12.5px;padding:6px 12px;border:1px solid var(--line);border-radius:99px}
+.art .mv{animation:drift 7s ease-in-out infinite}@keyframes drift{50%{transform:translateY(-8px)}}
+@media(max-width:900px){.svc,.svc.big{grid-column:span 6}}
+</style>
+<section class="band"><div class="wrap">
+ <div class="head"><div><span class="lab" data-r>The system</span><h2 data-r>Five capabilities. <em>One engine.</em></h2></div><div data-r><p>Each one earns its keep alone. Connected, they compound — one source of data, one accountable team.</p><a class="btn o" href="#services">Explore all services<i>↗</i></a></div></div>
+ <div class="bento" id="bento"></div>
+</div></section>
 
-  <!-- hero -->
-  <section class="hero inverted">
-    <svg class="hex-motif" style="top:var(--s-4);right:0" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
-      <g fill="none" stroke="currentColor" stroke-width="1.4">
-        <polygon points="20,4 38,15 38,37 20,48 2,37 2,15"/>
-        <polygon points="58,4 76,15 76,37 58,48 40,37 40,15"/>
-        <polygon points="39,40 57,51 57,73 39,84 21,73 21,51"/>
-        <circle cx="20" cy="4" r="2.4" fill="currentColor" stroke="none"/>
-        <circle cx="58" cy="4" r="2.4" fill="currentColor" stroke="none"/>
-        <circle cx="39" cy="40" r="2.4" fill="currentColor" stroke="none"/>
-      </g>
-    </svg>
-    <button class="hero-arrow hero-arrow--prev" id="heroPrev" aria-label="Previous slide">‹</button>
-    <button class="hero-arrow hero-arrow--next" id="heroNext" aria-label="Next slide">›</button>
-    <div class="wrap">
-      <div class="hero-slides" id="heroSlides" aria-roledescription="carousel">
-        <div class="hero-slide-track" id="heroTrack">
+<style>
+.flow{background:var(--teal);color:var(--cream)}.flow .lab{color:#C6C1B9}.flow em{color:var(--sand)}.flow .head p{color:#C6C1B9}
+.pipe{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.track{position:absolute;left:4%;right:4%;top:46px;height:2px;background:rgba(244,241,234,.15)}.track::after{content:"";position:absolute;left:0;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--tc2);box-shadow:0 0 16px 4px rgba(231,172,113,.6);animation:run 6s linear infinite}@keyframes run{to{left:calc(100% - 10px)}}
+.node{position:relative;background:#23403F;border:1px solid rgba(244,241,234,.1);border-radius:20px;padding:22px 18px;animation:lit 6s linear infinite;animation-delay:calc(var(--i)*1s)}@keyframes lit{0%,12%{border-color:rgba(231,172,113,.9);background:#284A49}20%,100%{border-color:rgba(244,241,234,.1);background:#23403F}}
+.node b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--cream);color:var(--teal);font:500 13px var(--sans);margin-bottom:26px}.node:last-child b{background:var(--tc2)}
+.node h4{margin:0 0 4px;font-weight:500;font-size:16.72px;letter-spacing:-.02em}.node p{margin:0;font-size:13.5px;color:#C6C1B9;line-height:1.45}
+.flow .end{font:italic 400 clamp(17.89px,2.06vw,27.52px) var(--serif);text-align:center;margin:56px 0 0;color:var(--cream)}
+@media(max-width:900px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}.track{display:none}}
+</style>
+<section class="band flow"><div class="wrap">
+ <div class="head"><div><span class="lab" data-r>How it connects</span><h2 data-r>One engine for your entire <em>digital operation.</em></h2></div><p data-r>A lead clicks a Meta ad, lands on your site, gets qualified by AI over WhatsApp, appears in your ERP as an opportunity, triggers its own follow-up, and shows up in Monday’s revenue report.</p></div>
+ <div class="pipe"><div class="track"></div>
+  <div class="node" data-r style="--i:0"><b>1</b><h4>Meta ad</h4><p>Traced from the first click</p></div>
+  <div class="node" data-r style="--i:1;--d:.08s"><b>2</b><h4>Your site</h4><p>One action per page</p></div>
+  <div class="node" data-r style="--i:2;--d:.16s"><b>3</b><h4>WhatsApp AI</h4><p>Qualified in seconds, any hour</p></div>
+  <div class="node" data-r style="--i:3;--d:.24s"><b>4</b><h4>ERP</h4><p>Lands as an opportunity</p></div>
+  <div class="node" data-r style="--i:4;--d:.32s"><b>5</b><h4>Follow-up</h4><p>Triggered by itself</p></div>
+  <div class="node" data-r style="--i:5;--d:.4s"><b>6</b><h4>Monday report</h4><p>Revenue, with its source</p></div>
+ </div>
+ <p class="end" data-r>Nobody re-typed anything. Nobody remembered to chase it.</p>
+</div></section>
 
-          <div class="hero-slide" aria-roledescription="slide" aria-label="1 of 3">
-            <div class="hero-grid">
-              <div>
-                <p class="eyebrow">Gurugram, India · Founder-led</p>
-                <h1>We build what your business <em>runs on</em><span class="accent">,</span></h1>
-                <p class="lead">Mosaic Engine builds your website, your app, your ERP, your marketing engine and your AI automation, then connects them so they behave as a single operation instead of five tools you have to hold together.</p>
-                <div class="actions">
-                  <a class="btn" href="contact.html">Book a free 30-minute systems audit</a>
-                  <a class="link-quiet" href="#system">See how it fits together</a>
-                </div>
-              </div>
-              <div class="hero-media">
-                <div class="hero-media-sq" aria-hidden="true"></div>
-                <div class="hero-media-frame">
-                  <img src="work/erp.jpg" alt="Mosaic Engine ERP dashboard — a real system we built, running live" width="960" height="600">
-                  <p class="hero-media-tab">Real software. Not a mockup.</p>
-                </div>
-                <div class="hero-badge hero-badge--1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6"/></svg><span>ERP</span></div>
-                <div class="hero-badge hero-badge--2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 L13.6 9.4 L20.5 12 L13.6 14.6 L12 21.5 L10.4 14.6 L3.5 12 L10.4 9.4 Z"/></svg><span>AI Automation</span></div>
-                <div class="hero-badge hero-badge--3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h2l7 4V5L6 9H4a1 1 0 0 0-1 1z"/><path d="M16.5 9a4.2 4.2 0 0 1 0 6"/></svg><span>Marketing</span></div>
-              </div>
-            </div>
-          </div>
+<style>
+.why{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,96px)}.why h2{font-size:clamp(24.77px,3.16vw,44.03px);margin:18px 0 22px}
+.prom{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.prom div{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;transition:transform .4s var(--ease)}.prom div:hover{transform:translateY(-4px)}
+.prom strong{font:italic 400 41.18px/1 var(--serif);color:var(--tc);display:block;margin-bottom:28px}.prom h4{margin:0 0 8px;font-weight:500;font-size:15.84px;letter-spacing:-.02em}.prom p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:860px){.why{grid-template-columns:1fr}}@media(max-width:520px){.prom{grid-template-columns:1fr}}
+</style>
+<section class="band" style="background:var(--bg2)"><div class="wrap why">
+ <div><span class="lab" data-r>Why us</span><h2 data-r>We’re new. <em>Here’s why that isn’t your risk.</em></h2><p data-r style="color:var(--mut);margin-bottom:24px">Four promises, written into every quote — not just said on a call.</p><a data-r class="btn d" href="#about">More about us<i>↗</i></a></div>
+ <div class="prom" id="prom"></div>
+</div></section>
 
-          <div class="hero-slide" aria-roledescription="slide" aria-label="2 of 3">
-            <div class="hero-grid">
-              <div>
-                <p class="eyebrow">Web + Marketing</p>
-                <h1>Built to turn visitors into <em>customers</em><span class="accent">,</span></h1>
-                <p class="lead">Sites designed around one action per page, wired into ads and your CRM so every rupee of spend is traceable back to a result.</p>
-                <div class="actions">
-                  <a class="btn" href="work.html">See our work</a>
-                  <a class="link-quiet" href="contact.html">Book the audit</a>
-                </div>
-              </div>
-              <div class="hero-media">
-                <div class="hero-media-sq" aria-hidden="true"></div>
-                <div class="hero-media-frame">
-                  <img src="work/avora.jpg" alt="Avora Events homepage — a real site we built, running live" width="960" height="600">
-                  <p class="hero-media-tab">Real software. Not a mockup.</p>
-                </div>
-                <div class="hero-badge hero-badge--1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><line x1="15.8" y1="15.8" x2="21" y2="21"/></svg><span>SEO</span></div>
-                <div class="hero-badge hero-badge--2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V11M10 20V4M16 20v-6M22 20H2"/></svg><span>Conversion tracking</span></div>
-                <div class="hero-badge hero-badge--3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="1"/><line x1="3" y1="9" x2="21" y2="9"/></svg><span>Brand</span></div>
-              </div>
-            </div>
-          </div>
+<style>
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.pj{display:block}
+.brw{border-radius:20px;overflow:hidden;aspect-ratio:4/3;position:relative;background:var(--g);transition:transform .6s var(--ease)}.pj:hover .brw{transform:translateY(-6px) rotate(-.4deg)}
+.brw .bar{display:flex;gap:6px;align-items:center;padding:12px 14px;border-bottom:1px solid rgba(244,241,234,.1)}.brw .bar i{width:8px;height:8px;border-radius:50%;background:rgba(244,241,234,.3)}.brw .bar span{margin-left:8px;font:11px var(--mono);color:rgba(244,241,234,.7);background:rgba(244,241,234,.08);padding:4px 10px;border-radius:99px}
+.brw .nm{position:absolute;inset:40px 0 0;display:grid;place-content:center;text-align:center;gap:8px;font:400 clamp(20.64px,2.06vw,30.27px)/1 var(--serif);color:var(--fg)}.brw .nm small{font:500 12px var(--sans);color:var(--ac)}
+.brw .nm{transition:transform .6s var(--ease)}.pj:hover .nm{transform:scale(1.05)}
+.pj .meta{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:13px;color:var(--mut)}.pj h3{font-size:19.01px;margin-top:6px}.pj p{margin:6px 0 0;color:var(--mut);font-size:15px}
+@media(max-width:900px){.proj{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.proj{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap">
+ <div class="head"><div><span class="lab" data-r>What we’ve built</span><h2 data-r>Systems we built to <em>show what we do.</em></h2></div><a data-r class="btn o" href="#work">View all six builds<i>↗</i></a></div>
+ <div class="proj" id="proj3"></div>
+</div></section>
 
-          <div class="hero-slide" aria-roledescription="slide" aria-label="3 of 3">
-            <div class="hero-grid">
-              <div>
-                <p class="eyebrow">ERP + Automation</p>
-                <h1>Software that runs <em>itself</em><span class="accent">,</span></h1>
-                <p class="lead">ERP, WhatsApp automation and reporting that keep working at 2am on a Sunday, without anyone chasing it.</p>
-                <div class="actions">
-                  <a class="btn" href="ai-automation.html">See how it works</a>
-                  <a class="link-quiet" href="contact.html">Book the audit</a>
-                </div>
-              </div>
-              <div class="hero-media">
-                <div class="hero-media-sq" aria-hidden="true"></div>
-                <div class="hero-media-frame">
-                  <img src="work/tools.jpg" alt="ToolVerse homepage — a real web app we built, running live" width="960" height="600">
-                  <p class="hero-media-tab">Real software. Not a mockup.</p>
-                </div>
-                <div class="hero-badge hero-badge--1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h2l7 4V5L6 9H4a1 1 0 0 0-1 1z"/><path d="M16.5 9a4.2 4.2 0 0 1 0 6"/></svg><span>Automation</span></div>
-                <div class="hero-badge hero-badge--2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6"/></svg><span>ERP</span></div>
-                <div class="hero-badge hero-badge--3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7" fill="currentColor" stroke="none"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg><span>Reporting</span></div>
-              </div>
-            </div>
-          </div>
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}.steps div{padding:26px 28px 0 0;border-top:2px solid var(--line);position:relative}.steps div::before{content:"";position:absolute;top:-2px;left:0;height:2px;width:0;background:var(--tc2);transition:width 1.2s var(--ease) calc(var(--d,0s) + .3s)}.steps div.in::before{width:100%}
+.steps h3{font:400 clamp(27.52px,2.75vw,37.15px)/1 var(--serif);letter-spacing:-.01em;margin:10px 0 12px}.steps p{margin:0;color:var(--mut);font-size:15px}.steps small{font:500 13px var(--sans);color:var(--tc)}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr;gap:32px 0}}@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.cta{margin-top:clamp(64px,8vw,110px);background:var(--tc2);color:#1B2F2E;border-radius:36px;padding:clamp(36px,6vw,84px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:center;overflow:hidden}
+.cta h2{font-size:clamp(27.52px,4.13vw,60.54px);margin:16px 0 18px}.cta em{color:#1B2F2E}.cta .lab{color:#1B2F2E}.cta .lab::before{background:#1B2F2E}.cta p{max-width:30em;opacity:.8;margin:0 0 26px}
+.cta .btn.d{background:#1B2F2E;color:#F4F1EA}
+.grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;aspect-ratio:1}.grid9 i{border-radius:8px;animation:sp 8s var(--ease) infinite;animation-delay:calc(var(--i)*.25s)}@keyframes sp{0%,40%,100%{transform:none}50%,90%{transform:rotate(90deg)}}
+@media(max-width:760px){.cta{grid-template-columns:1fr}.grid9{max-width:220px}}
+</style>
+<section class="band"><div class="wrap">
+ <div class="head"><div><span class="lab" data-r>From the blog</span><h2 data-r>ERPNext guides, <em>answers and tips.</em></h2></div><a data-r class="btn o" href="#blog">Read the blog<i>↗</i></a></div>
+ <div class="bgrid" id="homeBlog"></div>
+</div></section>
 
-        </div>
-      </div>
-      <div class="hero-dots" id="heroDots"></div>
-      <ul class="commitments">
-        <li>
-          <p class="eyebrow" style="margin-bottom:10px">Built to run</p>
-          <p style="font-weight:800;margin:0">Fixed scope, fixed price</p>
-        </li>
-        <li><strong data-count="3" data-suffix="">0</strong>months to working software, not a mockup</li>
-        <li><strong data-count="100" data-suffix="%">0</strong>yours — the code and every account</li>
-        <li><strong data-count="1" data-suffix="">0</strong>person building it — the founder</li>
-      </ul>
-    </div>
-  </section>
-
-  <script>
-  (function () {
-    var track = document.getElementById('heroTrack');
-    var slides = track.children;
-    var dotsEl = document.getElementById('heroDots');
-    var n = slides.length;
-    var i = 0, timer;
-    for (var d = 0; d < n; d++) {
-      var b = document.createElement('button');
-      b.setAttribute('aria-label', 'Go to slide ' + (d + 1));
-      if (d === 0) b.className = 'on';
-      dotsEl.appendChild(b);
-    }
-    var dots = dotsEl.children;
-    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var slidesEl = document.getElementById('heroSlides');
-    function render() {
-      var w = slidesEl.clientWidth;
-      track.style.transform = 'translateX(-' + (i * w) + 'px)';
-      for (var k = 0; k < n; k++) dots[k].classList.toggle('on', k === i);
-    }
-    window.addEventListener('resize', render);
-    function go(idx) { i = (idx + n) % n; render(); }
-    function restart() {
-      clearInterval(timer);
-      if (!reduced) timer = setInterval(function () { go(i + 1); }, 6000);
-    }
-    document.getElementById('heroPrev').addEventListener('click', function () { go(i - 1); restart(); });
-    document.getElementById('heroNext').addEventListener('click', function () { go(i + 1); restart(); });
-    for (var j = 0; j < n; j++) {
-      (function (idx) { dots[idx].addEventListener('click', function () { go(idx); restart(); }); })(j);
-    }
-    var heroSection = document.getElementById('heroSlides').closest('section');
-    heroSection.addEventListener('mouseenter', function () { clearInterval(timer); });
-    heroSection.addEventListener('mouseleave', restart);
-    heroSection.addEventListener('focusin', function () { clearInterval(timer); });
-    heroSection.addEventListener('focusout', restart);
-    render();
-    restart();
-
-    var counted = false;
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting || counted) return;
-        counted = true;
-        document.querySelectorAll('.commitments [data-count]').forEach(function (el) {
-          var to = parseInt(el.getAttribute('data-count'), 10);
-          var suffix = el.getAttribute('data-suffix') || '';
-          var t0 = performance.now();
-          function tick(t) {
-            var k = Math.min(1, (t - t0) / 1200);
-            el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))) + suffix;
-            if (k < 1) requestAnimationFrame(tick);
-          }
-          requestAnimationFrame(tick);
-        });
-      });
-    }, { threshold: 0.4 });
-    io.observe(document.querySelector('.commitments'));
-  })();
-  </script>
-
-  <!-- problem -->
-  <section class="section">
-    <div class="wrap">
-      <div class="split">
-        <div class="seam">
-          <div class="seam-head">
-            <p class="eyebrow">The problem</p>
-            <h2>Most businesses don't have a technology problem. They have a disconnection problem.</h2>
-          </div>
-        </div>
-        <div>
-          <p class="prose">The website doesn't talk to the CRM. Orders get re-typed into a spreadsheet. Leads sit unanswered for six hours. Ad spend goes out with no reliable read on what came back. Every tool works. Nothing works together.</p>
-          <p class="pull">The real cost isn't the software. It's the hours your team spends being the integration.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- the system -->
-  <section class="section" id="system" style="padding-top:0">
-    <div class="wrap">
-      <div class="seam">
-        <div class="seam-head">
-          <p class="eyebrow">The system</p>
-          <h2>Five capabilities. One engine.</h2>
-        </div>
-        <p class="lead" style="margin-top:var(--s-3)">Each one earns its keep alone. Connected, they compound.</p>
-
-        <div class="pillar-grid" style="margin-top:var(--s-5)">
-          <article class="pillar">
-          <div class="pillar-num"><div class="pillar-icon-badge"><svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="1"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="6" cy="6.7" r=".5" fill="currentColor" stroke="none"/><circle cx="8.5" cy="6.7" r=".5" fill="currentColor" stroke="none"/></svg></div><span>01</span></div>
-          <h3>A site that sells, not a brochure that sits.</h3>
-              <p class="prose">Fast, responsive, built around one clear action per page. Modern stack, real performance budgets, structured so search engines and buyers both find what they came for.</p>
-          <ul class="pillar-tags"><li>Marketing sites</li><li>Ecommerce</li><li>Landing pages</li><li>Brand and UI design</li></ul>
-          <a class="link-arrow" href="web-development.html">Web development <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-        </article>
-
-          <article class="pillar">
-          <div class="pillar-num"><div class="pillar-icon-badge"><svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="1.4"/><line x1="7" y1="17.5" x2="17" y2="17.5"/><circle cx="12" cy="19.7" r=".6" fill="currentColor" stroke="none"/></svg></div><span>02</span></div>
-          <h3>Put your business in your customer's pocket.</h3>
-              <p class="prose">Mobile apps and customer portals that carry on where the website stops. Bookings, orders, accounts, notifications, all reading from the same data your team sees.</p>
-          <ul class="pillar-tags"><li>Customer apps</li><li>Internal tools</li><li>Client portals</li><li>PWAs</li></ul>
-          <a class="link-arrow" href="app-development.html">App development <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-        </article>
-
-          <article class="pillar">
-          <div class="pillar-num"><div class="pillar-icon-badge"><svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6"/><path d="M5 11.5v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6"/></svg></div><span>03</span></div>
-          <h3>One source of truth for the entire company.</h3>
-              <p class="prose">ERPNext implementation and custom modules, so sales, inventory, finance, HR and operations stop keeping five separate versions of the truth and start reading from one.</p>
-          <ul class="pillar-tags"><li>ERPNext setup</li><li>Custom modules</li><li>CRM sync</li></ul>
-          <a class="link-arrow" href="erpnext-implementation.html">ERP solutions <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-        </article>
-
-          <article class="pillar">
-          <div class="pillar-num"><div class="pillar-icon-badge"><svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h2l7 4V5L6 9H4a1 1 0 0 0-1 1z"/><path d="M16.5 9a4.2 4.2 0 0 1 0 6"/><path d="M19.5 6.7a8 8 0 0 1 0 10.6"/></svg></div><span>04</span></div>
-          <h3>Spend you can trace all the way to revenue.</h3>
-              <p class="prose">SEO, Google Search and Meta campaigns wired directly into the CRM your sales team already uses. Every lead carries its source, so you know which rupee worked.</p>
-          <ul class="pillar-tags"><li>SEO</li><li>Google Ads</li><li>Meta Ads</li><li>Conversion tracking</li></ul>
-          <a class="link-arrow" href="digital-marketing.html">Digital marketing <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-        </article>
-
-          <article class="pillar">
-          <div class="pillar-num"><div class="pillar-icon-badge"><svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 L13.6 9.4 L20.5 12 L13.6 14.6 L12 21.5 L10.4 14.6 L3.5 12 L10.4 9.4 Z" fill="currentColor" stroke="none"/></svg></div><span>05</span></div>
-          <h3>The work that shouldn't need a person.</h3>
-              <p class="prose">Lead qualification, WhatsApp replies, follow-up sequences, data entry, weekly reporting. Handled the moment they happen, including at 2am on a Sunday.</p>
-          <ul class="pillar-tags"><li>WhatsApp automation</li><li>Qualification agents</li></ul>
-          <a class="link-arrow" href="ai-automation.html">AI automation <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-        </article>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ecosystem -->
-  <section class="section inverted">
-    <div class="wrap">
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-          <span>BUILD · CONNECT · GROW · AUTOMATE</span>
-          <span>BUILD · CONNECT · GROW · AUTOMATE</span>
-          <span>BUILD · CONNECT · GROW · AUTOMATE</span>
-          <span>BUILD · CONNECT · GROW · AUTOMATE</span>
-        </div>
-      </div>
-      <div class="seam col-8">
-        <div class="seam-head">
-          <h2>One engine for your entire digital operation.</h2>
-        </div>
-        <p class="prose" style="margin-top:var(--s-4)">A lead clicks a Meta ad, lands on your site, gets qualified by AI over WhatsApp, appears in your ERP as an opportunity, triggers its own follow-up, and shows up in Monday's revenue report. Nobody re-typed anything. Nobody remembered to chase it.</p>
-      </div>
-      <div class="ecosystem-diagram">
-        <div class="ecosystem-node"><div class="node-dot"></div><h4>Meta ad</h4><p>Traced from the first click</p></div>
-        <div class="ecosystem-node"><div class="node-dot" style="background:var(--paper)"></div><h4>Your site</h4><p>One action per page</p></div>
-        <div class="ecosystem-node"><div class="node-dot"></div><h4>WhatsApp AI</h4><p>Qualified in seconds, any hour</p></div>
-        <div class="ecosystem-node"><div class="node-dot"></div><h4>ERP</h4><p>Lands as an opportunity</p></div>
-        <div class="ecosystem-node"><div class="node-dot"></div><h4>Follow-up</h4><p>Triggered by itself</p></div>
-        <div class="ecosystem-node"><div class="node-dot"></div><h4>Monday report</h4><p>Revenue, with its source</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- why us -->
-  <section class="section">
-  <div class="wrap">
-  <div class="why-split">
-    <div class="why-split-l">
-      <svg class="hex-motif" style="left:-20px;top:-10px" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
-        <g fill="none" stroke="currentColor" stroke-width="1.4">
-          <polygon points="20,4 38,15 38,37 20,48 2,37 2,15"/>
-          <polygon points="58,4 76,15 76,37 58,48 40,37 40,15"/>
-          <polygon points="39,40 57,51 57,73 39,84 21,73 21,51"/>
-        </g>
-      </svg>
-      <p class="eyebrow">Why us</p>
-      <h2>We're new. Here's why that isn't your risk.</h2>
-      <p class="prose">Four promises, written into every quote, not just said on a call.</p>
-      <a class="link-arrow" href="about.html">More about us <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-    </div>
-    <div class="why-split-grid">
-      <div class="why-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="1"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="7.5" y1="2.5" x2="7.5" y2="6.5"/><line x1="16.5" y1="2.5" x2="16.5" y2="6.5"/><rect x="6.5" y="12" width="3" height="3" fill="currentColor" stroke="none"/></svg>
-        <h4>You see working software in 3 months.</h4>
-        <p>What you get is functional, not a mockup, with progress every two weeks along the way.</p>
-      </div>
-      <div class="why-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="13" rx="1"/><line x1="2.5" y1="9" x2="21.5" y2="9"/><rect x="6" y="12.5" width="5" height="3" fill="currentColor" stroke="none"/></svg>
-        <h4>Fixed scope, fixed price.</h4>
-        <p>Quoted before we start, in writing. No change-order surprises.</p>
-      </div>
-      <div class="why-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="1"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg>
-        <h4>You own everything.</h4>
-        <p>Code, hosting, domain and ad accounts, registered in your name from day one.</p>
-      </div>
-      <div class="why-tile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="14" height="10" rx="1"/><path d="M6.5 14.5v3l3.5-3" fill="none"/><rect x="10.5" y="9.5" width="3" height="3" fill="currentColor" stroke="none"/></svg>
-        <h4>You talk to the person building it.</h4>
-        <p>Direct access to the founder, not an account manager relaying messages.</p>
-      </div>
-    </div>
-  </div>
-  </div>
-  </section>
-
-  <!-- demonstration builds -->
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <div class="seam">
-        <div class="seam-head head-row">
-          <div>
-            <p class="eyebrow">What we've built</p>
-            <h2>Systems we built to show what we do.</h2>
-          </div>
-          <div class="track-nav">
-            <button type="button" class="track-arrow" id="caseTrackPrev" aria-label="Scroll projects left">‹</button>
-            <button type="button" class="track-arrow" id="caseTrackNext" aria-label="Scroll projects right">›</button>
-          </div>
-        </div>
-        <p class="lead" style="margin-top:var(--s-3)">Live builds, not mockups. We'd rather show you working software and let you click through than dress up stock photos as case studies.</p>
-        <div class="filter-tabs" role="group" aria-label="Filter projects by category">
-          <button type="button" class="filter-tab active" data-filter="all" aria-pressed="true">All</button>
-          <button type="button" class="filter-tab" data-filter="erp" aria-pressed="false">ERP</button>
-          <button type="button" class="filter-tab" data-filter="web" aria-pressed="false">Web</button>
-          <button type="button" class="filter-tab" data-filter="webapp" aria-pressed="false">Web App</button>
-          <button type="button" class="filter-tab" data-filter="ecommerce" aria-pressed="false">Ecommerce</button>
-        </div>
-        <div class="cards cards-3 track" id="caseTrack">
-          <article class="card" data-cat="erp">
-            <div class="card-media has-img"><img src="work/erp.jpg" alt="Mosaic Engine ERP dashboard — inventory, sales, HRMS and CRM modules" loading="lazy" width="960" height="600"></div>
-            <span class="card-tag">ERP</span>
-            <h3>Mosaic Engine ERP</h3>
-            <p>Full operations suite in one dashboard — inventory, supply chain, procurement, sales, POS, HRMS, CRM and finance.</p>
-            <a class="link-arrow" href="https://erp.mosaicengine.in" target="_blank" rel="noopener">erp.mosaicengine.in <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-          </article>
-          <article class="card" data-cat="web">
-            <div class="card-media has-img"><img src="work/avora.jpg" alt="Avora Events homepage — event design and production studio" loading="lazy" width="960" height="600"></div>
-            <span class="card-tag">Web + Events</span>
-            <h3>Avora Events</h3>
-            <p>Event design and production studio site — weddings, corporate, brand experiential and live production.</p>
-            <a class="link-arrow" href="https://avora.mosaicengine.in" target="_blank" rel="noopener">avora.mosaicengine.in <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-          </article>
-          <article class="card" data-cat="web">
-            <div class="card-media has-img"><img src="work/denta.jpg" alt="Denta homepage — dental clinic in Barcelona" loading="lazy" width="960" height="600"></div>
-            <span class="card-tag">Web + Healthcare</span>
-            <h3>Denta</h3>
-            <p>Dental clinic site for a Barcelona practice — services, implants, pricing and booking.</p>
-            <a class="link-arrow" href="https://denta.mosaicengine.in" target="_blank" rel="noopener">denta.mosaicengine.in <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-          </article>
-          <article class="card" data-cat="webapp">
-            <div class="card-media has-img"><img src="work/tools.jpg" alt="ToolVerse homepage — browser-based utility tools" loading="lazy" width="960" height="600"></div>
-            <span class="card-tag">Web App</span>
-            <h3>ToolVerse</h3>
-            <p>Browser-based utility tools — convert, compress, remove backgrounds. Everything runs client-side, nothing is uploaded.</p>
-            <a class="link-arrow" href="https://tools.sociobees.in" target="_blank" rel="noopener">tools.sociobees.in <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-          </article>
-          <article class="card" data-cat="ecommerce">
-            <div class="card-media has-img"><img src="work/resin.jpg?v=2" alt="Mystic Moldings homepage — handmade resin art and keepsakes" loading="lazy" width="960" height="600"></div>
-            <span class="card-tag">Web + Ecommerce</span>
-            <h3>Mystic Moldings</h3>
-            <p>Handmade resin art and keepsake brand — preserved-flower pieces made to order.</p>
-            <a class="link-arrow" href="https://resin.sociobees.in" target="_blank" rel="noopener">resin.sociobees.in <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-          </article>
-          <article class="card" data-cat="webapp">
-            <div class="card-media">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"/><circle cx="9" cy="10" r="1.6"/><path d="M3 16l5-4 4 3 5-6 4 5"/></svg>
-              <span>Downtown Luka CMS — sales analytics dashboard</span>
-            </div>
-            <span class="card-tag">Web App + POS</span>
-            <h3>Downtown Luka CMS</h3>
-            <p>Restaurant and bar management system — sales analytics, menu, table orders and a live kitchen display.</p>
-            <a class="link-arrow" href="https://luka.sociobees.in" target="_blank" rel="noopener">luka.sociobees.in <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <script>
-  (function () {
-    var tabs = document.querySelectorAll('.filter-tabs .filter-tab');
-    var cards = document.querySelectorAll('.cards-3 .card[data-cat]');
-    tabs.forEach(function (tab) {
-      tab.addEventListener('click', function () {
-        tabs.forEach(function (t) { t.classList.remove('active'); t.setAttribute('aria-pressed', 'false'); });
-        tab.classList.add('active');
-        tab.setAttribute('aria-pressed', 'true');
-        var f = tab.getAttribute('data-filter');
-        cards.forEach(function (card) {
-          card.hidden = f !== 'all' && card.getAttribute('data-cat') !== f;
-        });
-        document.getElementById('caseTrack').scrollTo({ left: 0, behavior: 'instant' });
-      });
-    });
-
-    var track = document.getElementById('caseTrack');
-    function step(dir) {
-      var card = track.querySelector('.card:not([hidden])');
-      var w = card ? card.getBoundingClientRect().width + 32 : 300;
-      track.scrollBy({ left: dir * w, behavior: 'smooth' });
-    }
-    document.getElementById('caseTrackPrev').addEventListener('click', function () { step(-1); });
-    document.getElementById('caseTrackNext').addEventListener('click', function () { step(1); });
-  })();
-  </script>
-
-  <!-- process -->
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <div class="seam">
-        <div class="seam-head"><h2>How it works</h2></div>
-        <div class="steps">
-          <div class="step">
-            <span class="step-num">01</span>
-            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.3" y1="15.3" x2="21" y2="21"/></svg>
-            <h3>Audit</h3>
-            <p>We map how your systems connect today and where the hours leak. 30 minutes, free.</p>
-          </div>
-          <div class="step">
-            <span class="step-num">02</span>
-            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/><rect x="9" y="9" width="6" height="6" fill="currentColor" stroke="none"/></svg>
-            <h3>Blueprint</h3>
-            <p>Fixed scope, fixed price, defined milestones, before any money changes hands.</p>
-          </div>
-          <div class="step">
-            <span class="step-num">03</span>
-            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7" fill="currentColor" stroke="none"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
-            <h3>Build</h3>
-            <p>Working software every two weeks. You see it, you use it, you redirect it.</p>
-          </div>
-          <div class="step">
-            <span class="step-num">04</span>
-            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16a8 8 0 0 1 16 0"/><line x1="12" y1="16" x2="15.5" y2="11"/><circle cx="12" cy="16" r="1" fill="currentColor" stroke="none"/></svg>
-            <h3>Run</h3>
-            <p>Handover, documentation, training, and ongoing optimisation if you want it.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- faq -->
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <div class="faq-layout">
-        <h2>Questions</h2>
-        <div class="faq">
-          <details open>
-            <summary>You don't have client case studies. Why should I hire you?</summary>
-            <p>Because our commitments are structural, not reputational. Fixed price, working software in 3 months, and full ownership of everything we build means the downside of trying us is a defined timeline and a defined amount. We'd rather earn the first ten clients on terms than on claims.</p>
-          </details>
-          <details>
-            <summary>What does a project cost?</summary>
-            <p>Websites start at ₹85,000. ERPNext implementations start at ₹1,25,000. Automation builds start at ₹65,000. Marketing retainers start at ₹25,000 a month plus ad spend. We quote a fixed price after the audit.</p>
-          </details>
-          <details>
-            <summary>How long does a website take?</summary>
-            <p>Two to six weeks depending on scale, page count and integrations. You see a working version at the two-week mark either way.</p>
-          </details>
-          <details>
-            <summary>Do you provide hosting?</summary>
-            <p>Yes. We configure hosting, set up CDN caching, and register everything in your name.</p>
-          </details>
-          <details>
-            <summary>Do you redesign existing websites?</summary>
-            <p>Yes. We audit where the current site loses conversions, modernise the stack, and rebuild around the actions that matter.</p>
-          </details>
-          <details>
-            <summary>Do you provide ongoing support?</summary>
-            <p>Yes. Maintenance packages cover security updates, backups, performance work and content changes.</p>
-          </details>
-          <details>
-            <summary>Can you build custom software?</summary>
-            <p>Yes. Custom ERP modules, CRM dashboards and automated data pipelines built around how your business already works.</p>
-          </details>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- cta -->
-  <section class="section inverted">
-    <div class="wrap">
-      <div class="seam col-7">
-        <div class="seam-head"><h2>Start with the audit.</h2></div>
-        <p class="lead" style="margin-top:var(--s-3)">Thirty minutes, free, no slide deck. We map how your systems connect today and where the time is going. You keep the map whether or not you work with us.</p>
-        <div class="actions">
-          <a class="btn" href="contact.html">Book the audit</a>
-          <a class="btn-quiet" href="https://wa.me/918827040680">Or WhatsApp +91 88270 40680</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
+<section class="band" style="background:var(--bg2)"><div class="wrap">
+ <div class="head"><div><span class="lab" data-r>How it works</span><h2 data-r>Four steps. <em>No surprises.</em></h2></div><p data-r>Fixed scope and a fixed price are agreed before any money changes hands.</p></div>
+ <div class="steps" id="steps"></div>
+ <div class="cta" data-r>
+  <div><span class="lab">Start with the audit</span><h2>Let’s find where <em>your hours leak.</em></h2><p>Thirty minutes, free, no slide deck. You keep the map whether or not you work with us.</p><div class="ctas"><a class="btn d" href="#contact">Book the audit<i>↗</i></a><a class="btn" style="border-color:rgba(27,47,46,.3)" href="https://wa.me/918827040680">WhatsApp +91 88270 40680</a></div></div>
+  <div class="grid9" aria-hidden="true" id="g9"></div>
+ </div>
+</div></section>
 </main>
 
-<footer class="site-foot" style="position:relative;overflow:hidden">
-  <svg class="hex-motif" style="bottom:0;left:0;transform:scaleY(-1)" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
-    <g fill="none" stroke="currentColor" stroke-width="1.4">
-      <polygon points="20,4 38,15 38,37 20,48 2,37 2,15"/>
-      <polygon points="58,4 76,15 76,37 58,48 40,37 40,15"/>
-      <polygon points="39,40 57,51 57,73 39,84 21,73 21,51"/>
-      <circle cx="20" cy="4" r="2.4" fill="currentColor" stroke="none"/>
-      <circle cx="58" cy="4" r="2.4" fill="currentColor" stroke="none"/>
-      <circle cx="39" cy="40" r="2.4" fill="currentColor" stroke="none"/>
-    </g>
-  </svg>
-  <div class="wrap" style="position:relative;z-index:1">
-    <div class="foot-grid">
-      <div>
-        <p class="foot-brand-name">mosaic engine</p>
-        <p style="font-size:var(--t-small);color:var(--slate);max-width:34ch">We build what your business runs on. Gurugram, Haryana.</p>
-        <div class="social" aria-label="Follow Mosaic Engine">
-          <a href="https://www.linkedin.com/company/mosaic-engine/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://wa.me/918827040680" target="_blank" rel="noopener">WhatsApp</a>
-          <a href="mailto:info@mosaicengine.in">Email</a>
-        </div>
-      </div>
-      <div>
-        <h4>Services</h4>
-        <ul>
-          <li><a href="web-development.html">Web development</a></li>
-          <li><a href="app-development.html">App development</a></li>
-          <li><a href="erpnext-implementation.html">ERP solutions</a></li>
-          <li><a href="digital-marketing.html">Digital marketing</a></li>
-          <li><a href="ai-automation.html">AI automation</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Company</h4>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="work.html">Work</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="terms.html">Terms</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-base">
-      <span>© 2026 Mosaic Engine</span>
-      <span>info@mosaicengine.in · +91 88270 40680</span>
-    </div>
-  </div>
-</footer>
+<style>
+.ph{padding:clamp(56px,8vw,120px) 0 clamp(40px,5vw,72px);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.ph h1{font-size:clamp(31.65px,5.5vw,79.81px);letter-spacing:-.05em;line-height:.95;margin:20px 0 34px;max-width:12em}
+.ph .row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;padding-top:28px;border-top:1px solid var(--line)}.ph .row p{color:var(--mut);font-size:clamp(14px,1.03vw,13.07px);max-width:34em;margin:0}
+.ph::after{content:"";position:absolute;width:520px;height:520px;right:-140px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(231,172,113,.28),transparent 65%);animation:breathe 8s ease-in-out infinite}@keyframes breathe{50%{transform:scale(1.15) translate(-30px,20px)}}
+.jump{display:flex;flex-wrap:wrap;gap:8px}.jump a{padding:8px 14px;border:1px solid var(--line);border-radius:99px;font-size:13.5px;transition:.3s}.jump a:hover{background:var(--ink);color:var(--bg)}
+.srow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center;padding:clamp(48px,6vw,80px) 0;border-bottom:1px solid var(--line)}
+.srow:nth-child(even) .sart{order:-1}.srow h2{font-size:clamp(23.39px,2.75vw,37.15px);margin:14px 0 18px}.srow p{color:var(--mut);margin:0 0 20px}
+.sn{font:italic 400 31.68px var(--serif);color:var(--tc)}
+.sart{aspect-ratio:4/3;border-radius:28px;background:var(--bg2);overflow:hidden;border:1px solid var(--line)}.sart svg{width:100%;height:100%}
+.out{margin-top:20px;padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:14.5px}.out b{color:var(--tc);font-weight:500;margin-right:8px}
+@media(max-width:820px){.srow{grid-template-columns:1fr}.srow:nth-child(even) .sart{order:0}}
+</style>
+<main class="page" id="p-services">
+<section class="ph dark"><div class="wrap"><span class="lab fade" style="--d:.05s">Services</span><h1 class="sh">Five capabilities, <em>built to work as one.</em></h1><div class="row fade" style="--d:.8s"><p>Each service stands on its own. Together they share one data layer and one accountable team — so nothing needs re-typing, chasing or reconciling.</p><div class="jump"><a href="#services" data-j="s1">Web</a><a href="#services" data-j="s2">Apps</a><a href="#services" data-j="s3">ERPNext</a><a href="#services" data-j="s4">Marketing</a><a href="#services" data-j="s5">AI</a></div></div></div></section>
+<section><div class="wrap" id="slist"></div></section>
+<section class="band flow"><div class="wrap">
+ <div class="head"><div><span class="lab" data-r>Engagement</span><h2 data-r>From a 30-minute audit to <em>software that runs itself.</em></h2></div><a data-r class="btn p" href="#contact">Book the audit<i>↗</i></a></div>
+ <div class="steps" id="steps2" style="--line:rgba(244,241,234,.15);--mut:#C6C1B9"></div>
+</div></section>
+</main>
 
-<div class="quick-dock">
-  <a class="dock-btn" href="https://wa.me/918827040680" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.1 8.1 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/><path d="M16.6 13.9c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.5.1-.5.8-.7 1-.3.2-.5.1a6.6 6.6 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.2 0-.3.1-.5l.4-.4.2-.4a.5.5 0 0 0 0-.4c-.1-.1-.5-1.2-.7-1.7s-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.8 2 4.7 4.7 0 0 0 1 2.5 10.6 10.6 0 0 0 4.1 3.6c1.4.6 2 .7 2.6.6a2.2 2.2 0 0 0 1.5-1 1.8 1.8 0 0 0 .1-1c-.1-.1-.2-.2-.4-.3z"/></svg>
-  </a>
-  <button class="dock-btn" id="dockTop" aria-label="Back to top" hidden>
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-  </button>
-</div>
+<main class="page" id="p-work">
+<section class="ph dark"><div class="wrap"><span class="lab fade" style="--d:.05s">Work</span><h1 class="sh">Live builds, <em>not mockups.</em></h1><div class="row fade" style="--d:.8s"><p>Systems we built to show what we do. Every one is running right now — click through and use it the way your customers would.</p><a class="btn o" href="#contact">Book the audit<i>↗</i></a></div></div></section>
+<section class="band"><div class="wrap"><div class="proj" id="proj6"></div></div></section>
+<section class="band" style="background:var(--bg2);padding-block:clamp(56px,7vw,96px)"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap">
+ <h2 data-r style="font-size:clamp(19.26px,2.34vw,31.65px);max-width:20em">No client case studies yet? <em>We’d rather earn the first ten clients on terms than on claims.</em></h2><a data-r class="btn d" href="#about">Read our four promises<i>↗</i></a>
+</div></section>
+</main>
+
+<style>
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.story h2{font-size:clamp(22.02px,2.61vw,35.78px);margin:16px 0 22px}.story p{color:var(--mut);margin:0 0 16px;max-width:36em}
+.plist{border-top:1px solid var(--line)}.plist div{display:grid;grid-template-columns:90px minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;padding:34px 0;border-bottom:1px solid var(--line)}
+.plist strong{font:italic 400 50.69px/1 var(--serif);color:var(--tc)}.plist h3{font-size:clamp(15.14px,1.65vw,22.02px)}.plist p{margin:0;color:var(--mut)}
+.princ{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.princ div{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;transition:transform .4s var(--ease)}.princ div:hover{transform:translateY(-4px)}
+.princ h4{margin:44px 0 8px;font-size:15.84px;font-weight:500;letter-spacing:-.02em}.princ p{margin:0;color:var(--mut);font-size:15px}
+.mini{display:grid;grid-template-columns:repeat(2,16px);gap:4px}.mini i{width:16px;height:16px;border-radius:3px;background:var(--line)}.mini i.on{background:var(--tc2);border-radius:3px 16px 3px 3px}
+@media(max-width:860px){.story{grid-template-columns:1fr}.plist div{grid-template-columns:70px 1fr}.plist p{grid-column:2}.princ{grid-template-columns:1fr 1fr}}@media(max-width:520px){.princ{grid-template-columns:1fr}}
+</style>
+<main class="page" id="p-about">
+<section class="ph dark"><div class="wrap"><span class="lab fade" style="--d:.05s">About</span><h1 class="sh">We’re new. <em>Here’s why that isn’t your risk.</em></h1><div class="row fade" style="--d:.8s"><p>A founder-led studio in Gurugram building the websites, apps, ERP, marketing and AI automation that growing businesses actually run on.</p></div></div></section>
+<section class="band"><div class="wrap story">
+ <div class="sart" data-r style="aspect-ratio:1"><svg viewBox="0 0 400 400" id="aboutArt"></svg></div>
+ <div><span class="lab" data-r>Why Mosaic Engine exists</span><h2 data-r>Most businesses don’t need more tools. They need the ones they have to <em>talk to each other.</em></h2><p data-r>Mosaic Engine builds your website, your app, your ERP, your marketing engine and your AI automation — then connects them so they behave as a single operation instead of five tools you have to hold together.</p><p data-r>Because our commitments are structural rather than reputational, the downside of trying us is a defined timeline and a defined amount. Nothing open-ended.</p></div>
+</div></section>
+<section class="band flow"><div class="wrap">
+ <div class="head"><div><span class="lab" data-r>Four promises</span><h2 data-r>Written into every quote, <em>not just said on a call.</em></h2></div><a data-r class="btn p" href="#contact">Book the audit<i>↗</i></a></div>
+ <div class="plist" id="plist" style="--line:rgba(244,241,234,.15);--mut:#C6C1B9;--tc:#F0BE92"></div>
+</div></section>
+<section class="band"><div class="wrap"><span class="lab" data-r>How we think</span><h2 data-r style="font-size:clamp(23.39px,3.03vw,41.28px);margin:18px 0 48px">Principles behind <em>every build.</em></h2><div class="princ" id="princ"></div></div></section>
+</main>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:start;padding:clamp(48px,7vw,100px) 0}
+.ct h1{font-size:clamp(33.02px,5.09vw,71.55px);letter-spacing:-.05em;line-height:.95;margin:20px 0 24px}.ct>div>p{color:var(--mut);margin:0 0 30px;max-width:30em}
+.gets{border-top:1px solid var(--line);margin-bottom:28px}.gets div{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}.gets b{color:var(--tc);font-weight:500}
+.chan{display:grid;gap:10px}.chan a{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-radius:16px;background:var(--card);border:1px solid var(--line);transition:transform .3s var(--ease),border-color .3s}.chan a:hover{transform:translateX(6px);border-color:var(--tc2)}.chan small{display:block;font-size:12px;color:var(--mut)}.chan span{font-weight:500}
+.form{background:var(--card);border:1px solid var(--line);border-radius:32px;padding:clamp(24px,4vw,48px);box-shadow:0 40px 80px -50px rgba(27,47,46,.5)}
+.form h2{font-size:clamp(17.89px,1.79vw,22.02px)}.fr{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin:30px 0 24px}
+.f label{display:block;font:500 13px var(--sans);color:var(--mut);margin-bottom:6px}.f input,.f textarea{width:100%;font:16px var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line);padding:10px 0 12px;transition:border-color .3s}.f input:focus,.f textarea:focus{outline:none;border-color:var(--tc2)}.f textarea{resize:vertical;min-height:90px}
+.f.bad input,.f.bad textarea{border-color:#B71C1C}.f .err{color:#B71C1C;font-size:12.5px;min-height:18px}
+.needs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 24px}.needs button{font:14px var(--sans);padding:9px 15px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;min-height:40px;transition:.25s}.needs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sub{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:14px}.sub small{color:var(--mut)}
+.done{display:none;text-align:left}.done.on{display:block;animation:pg .7s var(--ease)}.done pre{white-space:pre-wrap;background:var(--bg2);padding:16px;border-radius:14px;font:13px/1.5 var(--mono)}
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(32px,6vw,96px)}.faq h2{font-size:clamp(23.39px,2.75vw,38.53px);margin-top:16px}
+.qa{border-bottom:1px solid var(--line)}.qa:first-child{border-top:1px solid var(--line)}.qa button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;cursor:pointer;font:500 clamp(14px,1.17vw,14.45px) var(--sans);letter-spacing:-.02em}
+.qa button i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--bg2);display:grid;place-items:center;font-style:normal;transition:transform .4s var(--ease),background .3s}.qa.open button i{transform:rotate(45deg);background:var(--tc2)}
+.qa .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}.qa.open .a{grid-template-rows:1fr}.qa .a>div{overflow:hidden}.qa .a p{margin:0 0 24px;color:var(--mut);max-width:40em}
+@media(max-width:860px){.ct,.faq{grid-template-columns:1fr}}@media(max-width:520px){.fr{grid-template-columns:1fr}}
+</style>
+<main class="page" id="p-contact">
+<section class="dark"><div class="wrap ct">
+ <div><span class="lab fade" style="--d:.05s">Contact</span><h1 class="sh">Start with <em>the audit.</em></h1><p class="fade" style="--d:.7s">Thirty minutes, free, no slide deck. We map how your systems connect today and where the time is going. You keep the map whether or not you work with us.</p>
+  <div class="gets fade" style="--d:.85s"><div><b>a.</b>A map of every tool you run and how data moves</div><div><b>b.</b>Where the hours leak in your week</div><div><b>c.</b>A fixed-scope plan, if you want one</div></div>
+  <div class="chan fade" style="--d:1s"><a href="https://wa.me/918827040680"><div><small>WhatsApp</small><span>+91 88270 40680</span></div>↗</a><a href="mailto:info@mosaicengine.in"><div><small>Email</small><span>info@mosaicengine.in</span></div>↗</a><a href="https://www.linkedin.com/company/mosaic-engine/"><div><small>LinkedIn</small><span>/company/mosaic-engine</span></div>↗</a></div>
+ </div>
+ <div class="form fade" style="--d:.5s">
+  <form id="form" novalidate>
+   <h2>Book your systems audit</h2>
+   <div class="fr">
+    <div class="f"><label for="fn">Your name</label><input id="fn" required autocomplete="name"><div class="err"></div></div>
+    <div class="f"><label for="fc">Company</label><input id="fc" autocomplete="organization"><div class="err"></div></div>
+    <div class="f"><label for="fe">Email</label><input id="fe" type="email" required autocomplete="email"><div class="err"></div></div>
+    <div class="f"><label for="fw">WhatsApp</label><input id="fw" type="tel" placeholder="+91" autocomplete="tel"><div class="err"></div></div>
+   </div>
+   <div class="f"><label>What do you need?</label></div>
+   <div class="needs" id="needs"></div>
+   <div class="f"><label for="fm">Where does the time go today?</label><textarea id="fm" placeholder="Tell us what gets re-typed, chased or lost…"></textarea><div class="err"></div></div>
+   <div class="sub"><small>No slide deck. No sales pitch.</small><button class="btn p" type="submit">Book the free audit<i>↗</i></button></div>
+  </form>
+  <div class="done" id="done"><h2>Almost there, <em id="dn">friend.</em></h2><p style="color:var(--mut)">This page can’t send messages by itself. Copy your request below and send it on WhatsApp or email — we’ll pick a 30-minute slot with you.</p><pre id="dm"></pre><div class="ctas"><button class="btn p" id="copy" type="button">Copy request<i>↗</i></button><a class="btn o" href="https://wa.me/918827040680">Open WhatsApp<i>↗</i></a></div><p style="font-size:13px;color:var(--mut)">WhatsApp +91 88270 40680 · info@mosaicengine.in</p></div>
+ </div>
+</div></section>
+<section class="band" style="background:var(--bg2)"><div class="wrap faq"><div><span class="lab" data-r>Questions</span><h2 data-r>Straight answers, <em>before you ask.</em></h2></div><div id="faq"></div></div></section>
+</main>
+
+<style>
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.post{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s}.post:hover{transform:translateY(-6px);box-shadow:0 30px 60px -38px rgba(27,47,46,.5)}
+.cov{aspect-ratio:16/9;position:relative;overflow:hidden}.cov svg{width:100%;height:100%;display:block;transition:transform 1.2s var(--ease)}.post:hover .cov svg{transform:scale(1.06) rotate(-.6deg)}
+.cov .cbadge{position:absolute;left:14px;top:14px;font:500 12.5px var(--sans);padding:6px 12px;border-radius:99px;background:rgba(244,241,234,.92);color:#1B2F2E}
+.pb{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}.pb h3{font-size:clamp(14px,1.24vw,16.51px);letter-spacing:-.025em;line-height:1.15}.pb p{margin:0;color:var(--mut);font-size:15px}
+.pb .mt{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}.pb .mt b{font-weight:500;color:var(--tc);transition:transform .4s var(--ease)}.post:hover .mt b{transform:translateX(4px)}
+.feat{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);margin-bottom:22px}.feat .cov{aspect-ratio:auto;min-height:290px}.feat .pb{padding:clamp(24px,4vw,48px);justify-content:center}.feat h3{font-size:clamp(19.26px,2.2vw,30.27px)}
+.tools{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:34px}
+.cats{display:flex;flex-wrap:wrap;gap:8px}.cats button{font:500 14px var(--sans);min-height:42px;padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;transition:.3s var(--ease)}.cats button span{margin-left:6px;color:var(--mut);font-weight:400}.cats button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.cats button[aria-pressed=true] span{color:inherit;opacity:.7}
+.srch{position:relative;flex:0 1 300px}.srch input{width:100%;font:16px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:11px 18px 11px 42px}.srch svg{position:absolute;left:15px;top:50%;translate:0 -50%;width:16px;height:16px;color:var(--mut)}
+.empty{padding:56px 0;text-align:center;color:var(--mut);display:none}.empty.on{display:block}
+.ask{margin-top:64px;border-radius:28px;background:var(--teal);color:var(--cream);padding:clamp(28px,4vw,52px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.ask h3{font-size:clamp(17.89px,1.93vw,26.14px)}.ask em{color:var(--sand)}.ask p{margin:8px 0 0;color:#C6C1B9}
+.bgrid .post{opacity:0;animation:fi .7s var(--ease) forwards;animation-delay:calc(var(--k)*.06s)}
+@media(max-width:900px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.feat{grid-template-columns:1fr}.feat .cov{min-height:220px}}@media(max-width:580px){.bgrid{grid-template-columns:1fr}}
+.prog{position:fixed;left:0;top:0;height:3px;background:var(--tc2);width:0;z-index:60;transition:width .1s linear}
+.art-h{padding:clamp(40px,6vw,88px) 0 0}.back{display:inline-flex;gap:8px;align-items:center;font:500 14px var(--sans);color:var(--mut);margin-bottom:28px;transition:color .3s}.back:hover{color:var(--tc)}
+.art-h h1{font-size:clamp(24.77px,3.72vw,49.54px);letter-spacing:-.045em;line-height:1;max-width:15em;margin:16px 0 20px}.art-h .dek{font-size:clamp(14px,1.1vw,13.76px);color:var(--mut);max-width:38em;margin:0 0 22px}.art-h .by{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mut)}
+.acov{margin:40px 0 0;border-radius:28px;overflow:hidden;aspect-ratio:21/8}.acov svg{width:100%;height:100%;display:block}
+.alay{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(32px,5vw,80px);padding-block:56px clamp(64px,8vw,120px)}
+.body{font-size:16px;line-height:1.7;max-width:68ch}.body h3{font-size:clamp(15.14px,1.51vw,19.26px);margin:44px 0 12px;letter-spacing:-.025em;line-height:1.2}.body p{margin:0 0 18px}.body ol,.body ul{padding-left:1.3em;margin:0 0 20px}.body li{margin-bottom:8px}.body li::marker{color:var(--tc)}
+.body code{font:15px var(--mono);background:var(--bg2);padding:2px 7px;border-radius:6px}.body .tip{border-left:3px solid var(--tc2);background:var(--card);padding:16px 20px;border-radius:0 14px 14px 0;margin:24px 0;font-size:16px}.body .tip b{color:var(--tc);font-weight:500}
+.side{position:sticky;top:100px;align-self:start;display:grid;gap:16px}.side .box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}.side h4{margin:0 0 12px;font-weight:500;font-size:15px;color:var(--mut)}.side a.rl{display:block;padding:10px 0;border-top:1px solid var(--line);font-weight:500;font-size:15px;line-height:1.35;transition:color .3s}.side a.rl:hover{color:var(--tc)}
+.side .dark{background:var(--teal);color:var(--cream);border:0}.side .dark p{color:#C6C1B9;font-size:14.5px;margin:6px 0 16px}.side .dark h4{color:var(--cream);font-size:15.84px;letter-spacing:-.02em}
+@media(max-width:900px){.alay{grid-template-columns:1fr}.side{position:static}.acov{aspect-ratio:16/9}}
+</style>
+<main class="page" id="p-blog">
+<section class="ph dark"><div class="wrap"><span class="lab fade" style="--d:.05s">Blog</span><h1 class="sh">Notes from <em>the engine room.</em></h1><div class="row fade" style="--d:.8s"><p>Practical ERPNext guides, straight answers to the questions clients ask us, and tips that save hours — plus what we learn building websites, marketing and automation.</p></div></div></section>
+<section class="band" style="padding-top:clamp(40px,5vw,64px)"><div class="wrap">
+ <div class="tools"><div class="cats" id="cats" role="group" aria-label="Filter by category"></div><label class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="bq" type="search" placeholder="Search articles" aria-label="Search articles"></label></div>
+ <div id="feat"></div><div class="bgrid" id="blist"></div><p class="empty" id="bempty">No articles match that yet. Try another word or category.</p>
+ <div class="ask" data-r><div><h3>Stuck on something in ERPNext? <em>Ask us.</em></h3><p>Send your question on WhatsApp — the useful ones become the next Q&amp;A post.</p></div><a class="btn p" href="https://wa.me/918827040680">Ask on WhatsApp<i>↗</i></a></div>
+</div></section>
+</main>
+<main class="page" id="p-post">
+<div class="prog" id="prog"></div>
+<section class="art-h"><div class="wrap"><a class="back" href="#blog">← All articles</a><div id="ah"></div><div class="acov" id="acov"></div></div></section>
+<section><div class="wrap alay"><article class="body" id="abody"></article><aside class="side"><div class="box dark"><h4>Want this set up for you?</h4><p>We implement ERPNext end to end — fixed scope, fixed price, working software in 3 months.</p><a class="btn p" href="#contact">Book the audit<i>↗</i></a></div><div class="box"><h4>Keep reading</h4><div id="rel"></div></div></aside></div></section>
+</main>
+
+<style>
+.foot{background:var(--teal);color:var(--cream);padding:clamp(72px,9vw,120px) 0 36px;overflow:hidden}.foot .lab{color:#C6C1B9}
+.ftop{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px}.ftop h2{font-size:clamp(22.02px,2.48vw,33.02px);margin:16px 0 26px}.ftop em{color:var(--sand)}
+.fcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.fcols h5{margin:0 0 14px;font:500 13px var(--sans);color:#C6C1B9}.fcols a,.fcols span{display:block;padding:5px 0;font-size:15px;color:rgba(244,241,234,.86);transition:color .3s}.fcols a:hover{color:var(--sand)}
+.wmr{display:flex;align-items:center;gap:clamp(12px,2vw,28px);margin:clamp(48px,6vw,84px) 0 24px}.wmr svg{width:clamp(40px,7.6vw,108px);height:auto;flex:none}.wm{font:600 clamp(34px,8.2vw,124px)/1 var(--sans);letter-spacing:-.03em;margin:0;white-space:nowrap;display:flex}.wm em{color:var(--sand)}
+.wm span{flex:none;display:inline-block;letter-spacing:inherit;transform:translateY(100%);opacity:0;transition:transform 1s var(--ease),opacity 1s;transition-delay:calc(var(--i)*.04s)}.wm.in span{transform:none;opacity:1}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(244,241,234,.14);padding-top:22px;font-size:13px;color:#C6C1B9}
+@media(max-width:820px){.ftop{grid-template-columns:1fr}}@media(max-width:480px){.fcols{grid-template-columns:1fr 1fr}}
+</style>
+<footer class="foot"><div class="wrap">
+ <div class="ftop"><div><span class="lab">Start here</span><h2>Thirty minutes, free. <em>No slide deck.</em></h2><a class="btn p" href="#contact">Book the free audit<i>↗</i></a></div>
+  <div class="fcols"><div><h5>Services</h5><a href="#services">Web development</a><a href="#services">App development</a><a href="#services">ERPNext</a><a href="#services">Digital marketing</a><a href="#services">AI automation</a></div><div><h5>Company</h5><a href="#work">Work</a><a href="#about">About</a><a href="#blog">Blog</a><a href="#contact">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div><div><h5>Reach us</h5><a href="mailto:info@mosaicengine.in">info@mosaicengine.in</a><a href="https://wa.me/918827040680">+91 88270 40680</a><a href="https://www.linkedin.com/company/mosaic-engine/">LinkedIn</a><span>Gurugram, Haryana</span></div></div></div>
+ <div class="wmr"><svg viewBox="0 0 382 326" aria-hidden="true"><use href="#me-logo"/></svg><div class="wm" id="big" aria-label="Mosaic Engine"></div></div>
+ <div class="legal"><span>© 2026 Mosaic Engine · We build what your business runs on.</span><span>Build · Connect · Grow · Automate</span></div>
+</div></footer>
 
 <script>
-(function () {
-  var topBtn = document.getElementById('dockTop');
-  addEventListener('scroll', function () {
-    topBtn.hidden = window.scrollY < 500;
-  }, { passive: true });
-  topBtn.addEventListener('click', function () {
-    scrollTo({ top: 0, behavior: 'smooth' });
-  });
-})();
+{
+const $=s=>document.querySelector(s),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const C={t1:'#1B2F2E',t2:'#284A49',t3:'#33595A',t4:'#406E6D',t5:'#5A8A89',c1:'#C26838',c2:'#E7AC71',c3:'#E7AC71',c4:'#F0BE92',n1:'#F4F1EA',n2:'#DCD7CE',n3:'#B8B3AB'};
+// hero words
+const h=$('#h1');let wi=0;const split=el=>{[...el.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim()){f.append(w);return}const s=document.createElement('span');s.className='w';s.innerHTML=`<span style="--i:${wi++}">${w}</span>`;f.append(s)});n.replaceWith(f)}else split(n)})};
+split(h);document.querySelectorAll('.sh').forEach(el=>{wi=0;split(el)});
+// mosaic tiles
+const pal=[C.t2,C.t3,C.n1,C.c2,C.t4,C.n2,C.t2,C.c4,C.t5,C.t3,C.c1,C.n1,C.t2,C.t4,C.c3,C.t3,C.n2,C.t2,C.c2,C.t5,C.n1,C.t4,C.t3,C.c4,C.t2,C.c2,C.t4,C.n3,C.t3,C.t2],shp=['','q1','q2','q3','q4'];
+$('#mos').innerHTML=pal.map((c,i)=>`<i class="t ${shp[(i*7)%5]}" style="background:${c};--i:${i}"></i>`).join('');
+const tiles=[...document.querySelectorAll('.t')],cols=Object.values(C);
+if(!RM)setInterval(()=>{const t=tiles[Math.floor(Math.random()*tiles.length)];t.classList.remove('fl');void t.offsetWidth;t.classList.add('fl');setTimeout(()=>{t.style.background=cols[Math.floor(Math.random()*cols.length)];t.className='t fl '+shp[Math.floor(Math.random()*5)]},420)},900);
+// marquee
+const mw=['Websites','Mobile apps','ERPNext','Digital marketing','AI automation','WhatsApp automation'];const mh=mw.map(w=>`<span>${w}</span><b></b>`).join('');$('#mq').innerHTML=mh+mh+mh+mh;
+// services data
+const S=[['Web development','A site that sells, ','not a brochure that sits.','Fast, responsive, built around one clear action per page. Modern stack, real performance budgets, structured so search engines and buyers both find what they came for.',['Marketing sites','Ecommerce','Landing pages','Brand & UI design'],'Every rupee of ad spend traceable back to a result.'],
+['App development','Put your business in ','your customer’s pocket.','Mobile apps and customer portals that carry on where the website stops. Bookings, orders, accounts, notifications — all reading from the same data your team sees.',['Customer apps','Internal tools','Client portals','PWAs'],'One backend for the app, the site and the team dashboard.'],
+['ERPNext','One source of truth ','for the whole company.','ERPNext implementation and custom modules, so sales, inventory, finance, HR and operations stop keeping five separate versions of the truth and start reading from one.',['ERPNext setup','Custom modules','CRM sync','Data migration'],'ERP that keeps working at 2am on a Sunday, without anyone chasing it.'],
+['Digital marketing','Spend you can trace ','all the way to revenue.','Paid campaigns, SEO and conversion tracking connected to your CRM and ERP — so the Monday report shows revenue with its source, not just clicks.',['SEO','Meta & Google ads','Conversion tracking','Brand'],'Traced from the first click to the closed deal.'],
+['AI automation','Work that ','shouldn’t need a person.','Lead qualification, WhatsApp replies, follow-up sequences, data entry and weekly reporting — handled the moment they happen, including at 2am on a Sunday.',['WhatsApp automation','Qualification agents','Follow-ups','Reporting'],'Leads qualified in seconds, any hour.']];
+const art=[
+`<rect x="40" y="34" width="320" height="200" rx="14" fill="${C.n1}" stroke="${C.n2}"/><rect x="40" y="34" width="320" height="28" rx="14" fill="${C.t2}"/><circle cx="58" cy="48" r="4" fill="${C.c4}"/><circle cx="72" cy="48" r="4" fill="${C.n3}"/><rect x="64" y="84" width="150" height="16" rx="4" fill="${C.t1}"/><rect x="64" y="108" width="110" height="16" rx="4" fill="${C.c2}"/><rect x="64" y="140" width="170" height="7" rx="3" fill="${C.n3}"/><rect x="64" y="154" width="140" height="7" rx="3" fill="${C.n3}"/><g class="mv"><rect x="64" y="180" width="92" height="30" rx="15" fill="${C.c2}"/></g><g class="mv" style="animation-delay:-2s"><rect x="250" y="84" width="88" height="126" rx="10" fill="${C.t4}"/><circle cx="294" cy="132" r="22" fill="${C.c4}"/></g>`,
+`<g class="mv"><rect x="140" y="20" width="120" height="230" rx="22" fill="${C.t1}"/><rect x="150" y="36" width="100" height="198" rx="12" fill="${C.n1}"/><rect x="162" y="52" width="76" height="40" rx="8" fill="${C.c2}"/><rect x="162" y="102" width="76" height="10" rx="4" fill="${C.n3}"/><rect x="162" y="120" width="56" height="10" rx="4" fill="${C.n3}"/><rect x="162" y="148" width="76" height="30" rx="8" fill="${C.t4}"/><rect x="162" y="186" width="76" height="30" rx="8" fill="${C.n2}"/></g><g class="mv" style="animation-delay:-3s"><rect x="268" y="70" width="96" height="40" rx="12" fill="${C.c4}"/><rect x="36" y="150" width="96" height="40" rx="12" fill="${C.t5}"/></g>`,
+`${[0,1,2,3].map(r=>[0,1,2,3,4].map(c=>`<rect x="${50+c*62}" y="${32+r*52}" width="54" height="44" rx="8" fill="${[C.t2,C.t4,C.n1,C.c3,C.t3,C.n2,C.c2][(r*5+c)%7]}"><animate attributeName="opacity" values="1;.45;1" dur="${3+((r+c)%4)}s" begin="${(r*5+c)*.2}s" repeatCount="indefinite"/></rect>`).join('')).join('')}`,
+`<polyline points="40,220 100,190 150,200 200,150 260,130 320,80 360,60" fill="none" stroke="${C.c2}" stroke-width="5" stroke-linecap="round" stroke-dasharray="500" stroke-dashoffset="500"><animate attributeName="stroke-dashoffset" values="500;0;0;500" dur="6s" repeatCount="indefinite"/></polyline>${[0,1,2,3,4,5].map(i=>`<rect x="${52+i*52}" y="${236-(30+i*26)}" width="30" height="${30+i*26}" rx="5" fill="${i===5?C.t1:C.t4}" opacity=".35"/>`).join('')}<circle cx="360" cy="60" r="9" fill="${C.c2}"/>`,
+`<g class="mv"><rect x="50" y="40" width="200" height="54" rx="18" fill="${C.n1}" stroke="${C.n2}"/><rect x="70" y="58" width="140" height="8" rx="4" fill="${C.n3}"/><rect x="70" y="72" width="90" height="8" rx="4" fill="${C.n3}"/></g><g class="mv" style="animation-delay:-2s"><rect x="150" y="112" width="200" height="54" rx="18" fill="${C.t2}"/><rect x="170" y="130" width="140" height="8" rx="4" fill="${C.c4}"/><rect x="170" y="144" width="80" height="8" rx="4" fill="${C.t5}"/></g><g class="mv" style="animation-delay:-4s"><rect x="50" y="184" width="150" height="46" rx="18" fill="${C.c2}"/><circle cx="80" cy="207" r="5" fill="${C.t1}"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></circle><circle cx="98" cy="207" r="5" fill="${C.t1}"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" begin=".2s" repeatCount="indefinite"/></circle><circle cx="116" cy="207" r="5" fill="${C.t1}"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" begin=".4s" repeatCount="indefinite"/></circle></g>`];
+const IK=['web','app','erp','mkt','ai'];
+$('#bento').innerHTML=S.map((s,i)=>`<a href="#services" data-j="s${i+1}" class="svc ${i<2?'big':''}" data-r style="--d:${(i%3)*.08}s"><div class="top"><span>${s[0]}</span><i>↗</i></div><div class="art"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art[i]}</svg></div><h3>${s[1]}<em>${s[2]}</em></h3><p>${s[3]}</p><div class="tags">${s[4].map(t=>`<span>${t}</span>`).join('')}</div></a>`).join('');
+$('#slist').innerHTML=S.map((s,i)=>`<div class="srow" id="s${i+1}"><div><span class="sn" data-r>${['i','ii','iii','iv','v'][i]}.</span> <span class="lab" data-r>${s[0]}</span><h2 data-r>${s[1]}<em>${s[2]}</em></h2><p data-r>${s[3]}</p><div class="tags" data-r>${s[4].map(t=>`<span>${t}</span>`).join('')}</div><div class="out" data-r><b>Outcome</b>${s[5]}</div></div><div class="sart" data-r><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art[i]}</svg></div></div>`).join('');
+// promises
+const PR=[['3 mo','You see working software in 3 months.','Functional, not a mockup — with progress every two weeks along the way.'],['Fixed','Fixed scope, fixed price.','Quoted before we start, in writing. No change-order surprises.'],['100%','You own everything.','Code, hosting, domain and ad accounts, registered in your name from day one.'],['1:1','You talk to the person building it.','Direct access to the people writing the code, not an account manager relaying messages.']];
+$('#prom').innerHTML=PR.map((p,i)=>`<div data-r style="--d:${i*.08}s"><strong>${p[0]}</strong><h4>${p[1]}</h4><p>${p[2]}</p></div>`).join('');
+$('#plist').innerHTML=PR.map((p,i)=>`<div data-r style="--d:${i*.06}s"><strong>${['i','ii','iii','iv'][i]}.</strong><h3>${p[1]}</h3><p>${p[2]}</p></div>`).join('');
+// steps
+const ST=[['Audit','We map how your systems connect today and where the hours leak. 30 minutes, free.'],['Blueprint','Fixed scope, fixed price, defined milestones — before any money changes hands.'],['Build','Working software every two weeks. You see it, you use it, you redirect it.'],['Run','Handover, documentation, training, and ongoing optimisation if you want it.']];
+const sh=ST.map((s,i)=>`<div data-r style="--d:${i*.12}s"><small>Step ${i+1}</small><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');$('#steps').innerHTML=sh;$('#steps2').innerHTML=sh;
+$('#g9').innerHTML=[C.t1,C.n1,C.c4,C.n1,C.t1,C.c1,C.c4,C.n1,C.t1].map((c,i)=>`<i style="background:${c};--i:${i};border-radius:${['8px 100% 8px 8px','8px','8px 8px 100% 8px','8px','100% 8px 8px 8px','8px','8px 8px 8px 100%','8px','8px 100% 8px 8px'][i]}"></i>`).join('');
+// projects
+const PJ=[['Mosaic Engine ERP','Web app · ERP','Full operations suite in one dashboard — inventory, supply chain, procurement, sales, POS, HRMS, CRM and finance.','erp.mosaicengine.in','linear-gradient(140deg,#284A49,#1B2F2E)','#F4F1EA','#E7AC71','erp'],
+['Avora Events','Web · Events','Event design and production studio site — weddings, corporate, brand experiential and live production.','avora.mosaicengine.in','linear-gradient(140deg,#C26838,#8A4424)','#F4F1EA','#F0BE92','avora'],
+['Denta','Web · Healthcare','Dental clinic site for a Barcelona practice — services, implants, pricing and booking.','denta.mosaicengine.in','linear-gradient(140deg,#EDE8DF,#C6C1B9)','#1B2F2E','#C26838','denta'],
+['ToolVerse','Web app','Browser-based utility tools — convert, compress, remove backgrounds. Everything runs client-side; nothing is uploaded.','tools.sociobees.in','linear-gradient(140deg,#406E6D,#23403F)','#F4F1EA','#F0BE92','tools'],
+['Mystic Moldings','Web · Ecommerce','Handmade resin art and keepsake brand — preserved-flower pieces made to order.','resin.sociobees.in','linear-gradient(140deg,#F0BE92,#D98B54)','#1B2F2E','#1B2F2E','resin'],
+['Downtown Luka CMS','Web app · POS','Restaurant and bar management — sales analytics, menu, table orders and a live kitchen display.','luka.sociobees.in','linear-gradient(140deg,#33595A,#1B2F2E)','#F4F1EA','#E7AC71']];
+const pj=(p,i)=>`<a class="pj" href="https://${p[3]}" data-r style="--d:${(i%3)*.1}s"><div class="brw" style="--g:${p[4]};--fg:${p[5]};--ac:${p[6]}"><div class="bar"><i></i><i></i><i></i><span>${p[3]}</span></div><div class="nm">${p[0]}<small>${p[1]}</small></div>${p[7]?`<img class="slot" data-src="work/${p[7]}.jpg" alt="${p[0]} homepage">`:''}</div><div class="meta"><span>${p[1]}</span><span>Visit live ↗</span></div><h3>${p[0]}</h3><p>${p[2]}</p></a>`;
+$('#proj3').innerHTML=[0,1,5].map((k,i)=>pj(PJ[k],i)).join('');$('#proj6').innerHTML=PJ.map(pj).join('');
+// principles
+const PRN=[['One action per page','Every screen has a single job. Clarity sells better than cleverness.'],['Connected by default','Site, app, ERP and ads read from the same data. No re-typing, ever.'],['Runs at 2am on a Sunday','Automation that keeps working without anyone chasing it.'],['Yours from day one','Code, accounts and domains in your name. No lock-in.']];
+$('#princ').innerHTML=PRN.map((p,i)=>`<div data-r style="--d:${i*.08}s"><div class="mini">${[0,1,2,3].map(k=>`<i class="${k===i?'on':''}"></i>`).join('')}</div><h4>${p[0]}</h4><p>${p[1]}</p></div>`).join('');
+// about art: tiles converge
+$('#aboutArt').innerHTML=`<rect width="400" height="400" fill="${C.t1}"/>`+Array.from({length:25},(_,i)=>{const x=40+(i%5)*66,y=40+Math.floor(i/5)*66,c=[C.t3,C.t4,C.c2,C.n1,C.t2,C.c4,C.t5][(i*3)%7],dx=(i%5-2)*40,dy=(Math.floor(i/5)-2)*40;return `<rect x="${x}" y="${y}" width="58" height="58" rx="${i%4?8:29}" fill="${c}"><animateTransform attributeName="transform" type="translate" values="${dx} ${dy};0 0;0 0;${dx} ${dy}" keyTimes="0;.3;.7;1" dur="9s" begin="${(i%7)*.1}s" repeatCount="indefinite"/></rect>`}).join('');
+// faq
+const FQ=[['You don’t have client case studies. Why should I hire you?','Because our commitments are structural, not reputational. Fixed price, working software in 3 months, and full ownership of everything we build means the downside of trying us is a defined timeline and a defined amount. We’d rather earn the first ten clients on terms than on claims.'],['What does a project cost?','It depends on scope, and that’s the point of the audit: you get a fixed price in writing before any work starts.'],['How long does a website take?','You see working software within 3 months at most, with progress you can click through every two weeks.'],['Do you provide hosting?','Yes — and it’s registered in your name, so you own it from day one.'],['Do you redesign existing websites?','Yes. We start by mapping what the current site connects to, then rebuild around one clear action per page.'],['Do you provide ongoing support?','Handover, documentation and training are included; ongoing optimisation is available if you want it.'],['Can you build custom software?','Yes — custom ERPNext modules, internal tools, portals and automation built around how your business already works.']];
+$('#faq').innerHTML=FQ.map((q,i)=>`<div class="qa ${i?'':'open'}" data-r style="--d:${i*.05}s"><button aria-expanded="${!i}">${q[0]}<i>+</i></button><div class="a"><div><p>${q[1]}</p></div></div></div>`).join('');
+$('#faq').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.parentElement,o=q.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+// wordmark
+const bw='Mosaic Engine';$('#big').innerHTML=[...bw].map((ch,i)=>`<span style="--i:${i}${ch===' '?';width:.28em':''}" ${i>6?'class="e"':''}>${ch===' '?'':ch}</span>`).join('');document.querySelectorAll('#big .e').forEach(s=>{s.style.color='var(--sand)'});
+// needs + form
+const ND=['Website','Mobile app','ERPNext','Digital marketing','AI automation','Not sure yet'];$('#needs').innerHTML=ND.map(n=>`<button type="button" aria-pressed="false">${n}</button>`).join('');
+$('#needs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});
+let draft={};try{draft=JSON.parse(localStorage.getItem('me-draft')||'{}')}catch(e){}
+['fn','fc','fe','fw','fm'].forEach(id=>{const el=$('#'+id);if(draft[id])el.value=draft[id];el.addEventListener('input',()=>{draft[id]=el.value;el.closest('.f').classList.remove('bad');el.closest('.f').querySelector('.err').textContent='';try{localStorage.setItem('me-draft',JSON.stringify(draft))}catch(e){}})});
+$('#form').addEventListener('submit',e=>{e.preventDefault();let ok=true;const chk=(id,cond,msg)=>{const f=$('#'+id).closest('.f');if(!cond){ok=false;f.classList.add('bad');f.querySelector('.err').textContent=msg}};
+chk('fn',$('#fn').value.trim().length>1,'Please add your name.');chk('fe',/^\S+@\S+\.\S+$/.test($('#fe').value),'Please add a valid email.');if(!ok)return;
+const needs=[...document.querySelectorAll('#needs [aria-pressed=true]')].map(b=>b.textContent).join(', ')||'Not specified';
+$('#dn').textContent=$('#fn').value.trim().split(' ')[0]+'.';$('#dm').textContent=`Hi Mosaic Engine — I'd like to book the free 30-minute systems audit.\nName: ${$('#fn').value}\nCompany: ${$('#fc').value||'—'}\nEmail: ${$('#fe').value}\nWhatsApp: ${$('#fw').value||'—'}\nNeeds: ${needs}\nWhere the time goes: ${$('#fm').value||'—'}`;
+$('#form').style.display='none';$('#done').classList.add('on')});
+$('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#dm').textContent);$('#copy').firstChild.textContent='Copied '}catch(err){$('#copy').firstChild.textContent='Select the text above '}});
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const t=en.target;t.classList.add('in');io.unobserve(t);t.querySelectorAll('[data-c]').forEach(cnt)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+const cnt=el=>{const to=+el.dataset.c;if(RM){el.textContent=to;return}const t0=performance.now();const step=n=>{const p=Math.min(1,(n-t0)/1400);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const watch=()=>document.querySelectorAll('.page.show [data-r]:not(.in), .foot [data-r]:not(.in)').forEach(el=>io.observe(el));
+const bigIO=new IntersectionObserver(es=>es.forEach(en=>en.isIntersecting&&en.target.classList.add('in')),{threshold:.3});bigIO.observe($('#big'));
+// tilt on service cards
+document.addEventListener('pointermove',e=>{if(RM)return;const c=e.target.closest('.svc');document.querySelectorAll('.svc').forEach(s=>{if(s!==c)s.style.transform=''});if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateY(${x*5}deg) rotateX(${-y*5}deg) translateY(-4px)`});
+// blog
+const CAT={g:['ERPNext Guides',C.t2,C.c2],q:['ERPNext Q&A',C.c1,C.t1],t:['ERPNext Tips & Tricks',C.t4,C.c4],a:['AI Automation',C.t1,C.c3],w:['Web & Marketing',C.c2,C.t2],b:['Business Systems',C.t3,C.n1]};
+const P=[
+{s:'erpnext-setup-order',c:'g',m:9,t:'Setting up ERPNext from zero: the order that saves you a rework',x:'Most messy ERPNext setups come from doing the right steps in the wrong order. Here is the sequence we follow on every implementation.',b:`<p>ERPNext is flexible, which is exactly why a rushed setup hurts later. Masters created before their parents exist, opening balances entered as ordinary transactions, and items without proper groups all come back as cleanup work. This is the order we use.</p>
+<h3>1. Company, currency and fiscal year</h3><p>Run the setup wizard carefully: company name, abbreviation, default currency and the first fiscal year. The company abbreviation is added to account and warehouse names, so choose it once and keep it short.</p>
+<h3>2. Chart of accounts</h3><p>Start from the standard chart for your country and adjust it before any transaction is posted. Add the bank and cash accounts you actually use, and map tax accounts. Restructuring accounts after invoices exist is painful.</p>
+<h3>3. Warehouses and stock settings</h3><p>Create one warehouse per physical location (and separate ones for things like work-in-progress or rejected goods if you need them). Decide your valuation method — FIFO or Moving Average — in Stock Settings before stock moves.</p>
+<h3>4. Item groups, UOMs and price lists</h3><p>Build the item group tree first, check your units of measure and conversion factors, then create selling and buying price lists. These are the parents every item will hang from.</p>
+<h3>5. Items, customers and suppliers</h3><p>Now import masters in bulk (see our Data Import guide). Set customer groups, territories and supplier groups so reports make sense from day one.</p>
+<h3>6. Opening balances — the right way</h3><ul><li>Use the <b>Opening Invoice Creation Tool</b> for unpaid customer and supplier invoices.</li><li>Use <b>Stock Reconciliation</b> (purpose: Opening Stock) for quantities and values on hand.</li><li>Post remaining ledger balances with an opening Journal Entry.</li></ul>
+<div class="tip"><b>Tip:</b> Pick a cut-off date, freeze the old system on that date, and enter every opening balance as of that day. Mixed dates are the most common reason trial balances refuse to match.</div>
+<h3>7. Users, roles and permissions — last</h3><p>Invite users only once the data is in place, give them roles that match their job, and restrict by company or warehouse with User Permissions where needed. Then train on real data, not a demo.</p>`},
+{s:'erpnext-data-import',c:'g',m:7,t:'Moving your data into ERPNext with the Data Import tool',x:'Spreadsheets of customers, items and suppliers can go in cleanly — if you test small, use the official template and read the import log.',b:`<p>ERPNext ships with a <b>Data Import</b> tool that handles most migrations without any code. Used carefully it saves days; used carelessly it creates hundreds of duplicates.</p>
+<h3>Start from the template, not your own sheet</h3><p>Open Data Import, choose the document type (for example Item or Customer) and download the template. Select only the columns you need, plus every mandatory one. Paste your data into that template instead of uploading your old export directly.</p>
+<h3>Insert or update — choose deliberately</h3><p>The tool can <b>insert new records</b> or <b>update existing records</b>. For updates, keep the record ID (the name column) so ERPNext knows which record to change.</p>
+<h3>Clean before you import</h3><ul><li>Remove duplicates and trailing spaces in names.</li><li>Make sure linked values already exist — an item group, territory or UOM in your sheet must match a record in ERPNext exactly.</li><li>Use one date format throughout.</li></ul>
+<h3>Test with ten rows</h3><p>Import a small sample first, check the records it created, then run the full file. The import log lists every failed row with the reason, so you can fix and re-import only those.</p>
+<div class="tip"><b>Order matters:</b> import parents before children — item groups before items, customer groups and territories before customers, chart of accounts before anything financial.</div>`},
+{s:'erpnext-whatsapp-leads',c:'g',m:6,t:'How a WhatsApp enquiry can land in ERPNext as a lead — automatically',x:'The flow behind “qualified in seconds, any hour”: from a WhatsApp message to a Lead your sales team can act on.',b:`<p>Most enquiries in India arrive on WhatsApp, and most of them never reach the CRM. Connecting the two is one of the highest-value automations we build.</p>
+<h3>The moving parts</h3><ol><li><b>WhatsApp Business Platform</b> — the official API from Meta, which sends incoming messages to a webhook you control.</li><li><b>A small integration layer</b> — a custom Frappe app or middleware that receives the webhook, asks a few qualifying questions, and decides what happens next.</li><li><b>ERPNext CRM</b> — the integration creates or updates a Lead with the name, phone number, need and source.</li></ol>
+<h3>What gets qualified</h3><p>Keep it to the questions your sales team actually uses to prioritise: what they need, when, where, and a rough budget band. Everything else can wait for a human.</p>
+<h3>What happens after</h3><p>Once the Lead exists, ERPNext’s own tools take over: assignment rules route it to the right person, notifications alert them, and the lead source carries through to the opportunity and, eventually, the sales invoice — which is how Monday’s revenue report knows where the money came from.</p>
+<div class="tip"><b>Rule of thumb:</b> automate the first reply and the data entry, never the relationship. A person should still own every qualified lead.</div>`},
+{s:'erpnext-qa-owners',c:'q',m:8,t:'ERPNext Q&A: the questions every business owner asks us first',x:'Is it really free? Does it handle GST? Can my team use it on a phone? Straight answers to the first-meeting questions.',b:`<h3>Is ERPNext really free?</h3><p>The software is open source, so there is no licence fee per user. You still pay for hosting, implementation, any custom work and support. The total is usually far lower than per-seat ERPs, but it is not zero.</p>
+<h3>Where does it run?</h3><p>Either on managed hosting such as Frappe Cloud, or on your own server. We register hosting in your name either way, so you are never locked to us.</p>
+<h3>Does it handle Indian GST?</h3><p>Yes — Indian compliance (GST, e-invoicing and e-way bills) is handled through the India Compliance app built for ERPNext. It needs proper setup of your GSTINs, tax templates and item HSN codes.</p>
+<h3>Can my team use it on a phone?</h3><p>ERPNext runs in the browser and its interface adapts to mobile screens, so approvals, stock checks and sales entries work from a phone.</p>
+<h3>How long does implementation take?</h3><p>It depends on modules and data quality. Our commitment is working software within three months, with something you can click through every two weeks.</p>
+<h3>Can it grow with us?</h3><p>Yes. Multiple companies, branches and warehouses are built in, and new modules — manufacturing, HR, projects — can be switched on later without migrating again.</p>`},
+{s:'erpnext-qa-operations',c:'q',m:7,t:'ERPNext Q&A: manufacturing, branches and inventory',x:'Answers to the operational questions: multi-branch stock, batches and serial numbers, bills of materials and approvals.',b:`<h3>We have three branches. One ERPNext or three?</h3><p>Usually one. Each branch becomes a warehouse (or a separate company if it files separately), and user permissions keep each team focused on its own location while management sees everything.</p>
+<h3>Can it track batches and expiry dates?</h3><p>Yes. Turn on batch tracking per item and ERPNext records batch numbers and expiry on every stock movement — essential for food, pharma and cosmetics.</p>
+<h3>What about serial numbers?</h3><p>Items can be serialised so each unit is traced from purchase to sale and warranty.</p>
+<h3>How does manufacturing work?</h3><p>You define a <b>Bill of Materials</b> for each product, raise a <b>Work Order</b> against it, and ERPNext reserves raw materials, tracks work in progress and adds finished goods to stock when production completes. Job Cards cover individual operations if you need that detail.</p>
+<h3>Can purchases need approval above a limit?</h3><p>Yes, with a Workflow on Purchase Order or Material Request — for example, anything above an amount you set must be approved by a manager before it can be submitted.</p>`},
+{s:'erpnext-tips-hours',c:'t',m:6,t:'10 ERPNext tips that quietly save hours every week',x:'Built-in features most teams never switch on — from the search bar to recurring invoices and saved reports.',b:`<ol><li><b>Use the search bar as a command line.</b> Type “new sales invoice” or a customer’s name and jump straight there.</li><li><b>Save with Ctrl+S.</b> Small, but it adds up across a day of data entry.</li><li><b>Recurring invoices with Auto Repeat.</b> Retainers and rent bill themselves on schedule.</li><li><b>Assignment Rules.</b> Spread new leads or issues across a team automatically.</li><li><b>Notifications.</b> Email or system alerts when, say, an order above a set value is submitted.</li><li><b>Saved reports.</b> Filter a report once, save it, and add it to your workspace.</li><li><b>Number cards and dashboard charts.</b> Put today’s sales or overdue invoices on the home screen.</li><li><b>Naming series.</b> Give documents readable prefixes per branch or year.</li><li><b>Print Format Builder.</b> Brand your invoices without writing code.</li><li><b>Custom fields sparingly.</b> Add only fields someone will actually fill and use in a report.</li></ol>
+<div class="tip"><b>Start with two.</b> Pick the two tips that touch your busiest daily task and roll them out first — adoption beats feature count.</div>`},
+{s:'erpnext-tips-mistakes',c:'t',m:5,t:'5 ERPNext mistakes we fix most often',x:'Cancelled-and-amended chaos, missing user permissions, and customisations nobody uses — and how to avoid them.',b:`<h3>1. Fixing stock by editing old entries</h3><p>Cancelling and amending months-old documents ripples through valuations. Correct the present with a Stock Reconciliation or a correcting entry instead.</p>
+<h3>2. Everyone is a System Manager</h3><p>It is quicker on day one and risky forever after. Give each person the roles their job needs and use User Permissions to scope by company or warehouse.</p>
+<h3>3. Customising before using</h3><p>Teams often add dozens of custom fields before running a single real transaction. Use the standard flow for a few weeks first; most “missing” fields turn out to exist already.</p>
+<h3>4. Opening balances on different dates</h3><p>Use one cut-off date for opening stock, receivables, payables and ledger balances, or the trial balance will never tie out.</p>
+<h3>5. No one owns the system</h3><p>An ERP without an internal owner decays. Name one person who approves changes, users and new reports.</p>`},
+{s:'ai-whatsapp-2am',c:'a',m:5,t:'What “working at 2am on a Sunday” actually means for a small business',x:'Automation isn’t about replacing your team. It is about the enquiries, follow-ups and reports that fall through the gaps between shifts.',b:`<p>The work that gets dropped in a small business is rarely the hard work. It is the reply to an enquiry that came in late, the follow-up nobody remembered, the report someone compiles by hand every Monday.</p>
+<h3>Good first automations</h3><ul><li>Instant, honest replies to new enquiries with a few qualifying questions.</li><li>Follow-up reminders triggered by the system, not by memory.</li><li>Data entry from forms and messages straight into your ERP or CRM.</li><li>A weekly report that assembles itself from data you already have.</li></ul>
+<h3>What not to automate</h3><p>Negotiation, complaints and anything where a customer expects a person. The aim is to give your team more time for those conversations, not fewer of them.</p>
+<div class="tip"><b>Measure it:</b> before automating, note how long the task takes and how often it is missed. Check again after a month.</div>`},
+{s:'one-action-per-page',c:'w',m:4,t:'One action per page: why your website should do less',x:'Pages that ask visitors to do five things usually get none of them done. How we design around a single clear action.',b:`<p>Every page on a site has a job. A service page should get an enquiry; a product page should get an add-to-cart. When a page offers a newsletter, three CTAs, a chatbot and social links, visitors hesitate — and leave.</p>
+<h3>How we apply it</h3><ol><li>Write down the one action for each page before designing it.</li><li>Make that action the most visible element, repeated at natural stopping points.</li><li>Demote everything else to plain links.</li><li>Track that one action as a conversion, wired to your CRM, so you know what each page earns.</li></ol>
+<p>The result is a site that feels calmer and performs better — and reports that show which pages actually bring in business.</p>`},
+{s:'cost-of-retyping',c:'b',m:5,t:'The hidden cost of re-typing: finding the leaks in your week',x:'A simple exercise to see where your team acts as the integration between tools — the starting point of every audit we run.',b:`<p>Most businesses don’t have a technology problem; they have a disconnection problem. The symptom is re-typing: the same order entered on the website, in a spreadsheet and again in accounts.</p>
+<h3>Try this exercise</h3><ol><li>List every tool your team uses in a normal week.</li><li>Draw an arrow each time information moves from one to another.</li><li>Mark every arrow that a person carries by hand.</li><li>Estimate minutes per week for each hand-carried arrow.</li></ol>
+<p>The hand-carried arrows are your leaks. They cost time, introduce errors and delay decisions. Fix the biggest one first — that is usually where an ERP, an integration or an automation pays back fastest.</p>
+<div class="tip"><b>Want help?</b> This is exactly what our free 30-minute systems audit maps, and you keep the map either way.</div>`}];
+const cover=(p,big)=>{const [,a,b]=CAT[p.c];let seed=[...p.s].reduce((s,ch)=>s+ch.charCodeAt(0),0);const r=()=>{seed=(seed*9301+49297)%233280;return seed/233280};const pal=[a,b,C.n1,C.t1,C.c4,C.t4];let o=`<rect width="320" height="180" fill="${a}"/>`;for(let y=0;y<4;y++)for(let x=0;x<7;x++){const k=Math.floor(r()*6),rr=r();if(rr<.25)continue;const px=8+x*44,py=8+y*42;const q=Math.floor(r()*4),R=38;const d=[`M${px} ${py+R}V${py}h${R}a${R} ${R} 0 0 1 -${R} ${R}z`,`M${px} ${py}h${R}v${R}a${R} ${R} 0 0 1 -${R} -${R}z`,`M${px+R} ${py}v${R}h-${R}a${R} ${R} 0 0 1 ${R} -${R}z`,`M${px} ${py}h${R}v${R}h-${R}z`][rr<.55?3:q];o+=`<path d="${d}" fill="${pal[k]}" opacity="${.55+r()*.45}"/>`}return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${o}</svg>`};
+const card=(p,k,feat)=>`<a class="post${feat?' feat':''}" href="#blog-${p.s}" style="--k:${k}"><div class="cov">${cover(p)}<span class="cbadge">${CAT[p.c][0]}</span></div><div class="pb"><h3>${p.t}</h3><p>${p.x}</p><div class="mt"><span>${p.m} min read</span><b>Read →</b></div></div></a>`;
+let bc='all';
+const cats=[['all','All']].concat(Object.entries(CAT).map(([k,v])=>[k,v[0]]));
+$('#cats').innerHTML=cats.map(([k,n])=>`<button type="button" data-c="${k}" aria-pressed="${k==='all'}">${n.replace('&','&amp;')}<span>${k==='all'?P.length:P.filter(p=>p.c===k).length}</span></button>`).join('');
+const drawBlog=()=>{const q=$('#bq').value.trim().toLowerCase();const L=P.filter(p=>(bc==='all'||p.c===bc)&&(!q||(p.t+' '+p.x+' '+CAT[p.c][0]).toLowerCase().includes(q)));
+ $('#feat').innerHTML=L.length&&!q?`<div class="bgrid" style="grid-template-columns:1fr">${card(L[0],0,true)}</div>`:'';$('#blist').innerHTML=(q?L:L.slice(1)).map((p,i)=>card(p,i+1)).join('');$('#bempty').classList.toggle('on',!L.length)};
+$('#cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;bc=b.dataset.c;$('#cats').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawBlog()});
+$('#bq').addEventListener('input',drawBlog);drawBlog();
+$('#homeBlog').innerHTML=[P[0],P[3],P[5]].map((p,i)=>card(p,i)).join('');
+const renderPost=s=>{const p=P.find(x=>x.s===s);if(!p)return;$('#ah').innerHTML=`<span class="lab">${CAT[p.c][0].replace('&','&amp;')}</span><h1>${p.t}</h1><p class="dek">${p.x}</p><div class="by"><span>By Mosaic Engine</span><span>${p.m} min read</span></div>`;$('#acov').innerHTML=cover(p);$('#abody').innerHTML=p.b;
+ const rel=P.filter(x=>x!==p&&x.c===p.c).concat(P.filter(x=>x!==p&&x.c!==p.c)).slice(0,4);$('#rel').innerHTML=rel.map(x=>`<a class="rl" href="#blog-${x.s}">${x.t}</a>`).join('');document.title=p.t+' — Mosaic Engine'};
+addEventListener('scroll',()=>{if(!$('#p-post').classList.contains('show'))return;const a=$('#abody'),r=a.getBoundingClientRect(),t=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight*.6)));$('#prog').style.width=(t*100)+'%'},{passive:true});
+// image slots
+document.querySelectorAll('img.slot').forEach(i=>{i.addEventListener('load',()=>i.classList.add('ok'));i.addEventListener('error',()=>i.remove());i.src=i.dataset.src});
+// router
+const pages=['home','services','work','about','blog','contact'],links=document.querySelectorAll('#links a'),pill=$('#pill');
+const movePill=()=>{const a=$('#links a.on');if(!a||innerWidth<=900)return;pill.style.left=a.offsetLeft+'px';pill.style.width=a.offsetWidth+'px'};
+let jumpTo=null;
+const route=()=>{const hs=location.hash.slice(1);let p=pages.includes(hs)?hs:'home';document.title='Mosaic Engine — Website';if(hs.startsWith('blog-')&&P.some(x=>'blog-'+x.s===hs)){p='post';renderPost(hs.slice(5))}document.querySelectorAll('.page').forEach(m=>m.classList.toggle('show',m.id==='p-'+p));links.forEach(a=>a.classList.toggle('on',a.dataset.p===(p==='post'?'blog':p)));movePill();$('#links').classList.remove('open');
+ document.querySelectorAll('.page.show .w>span').forEach(s=>{s.style.animation='none';void s.offsetWidth;s.style.animation=''});
+ if(jumpTo){const t=document.getElementById(jumpTo);jumpTo=null;setTimeout(()=>t&&t.scrollIntoView({behavior:RM?'auto':'smooth'}),60)}else window.scrollTo(0,0);watch()};
+document.addEventListener('click',e=>{const j=e.target.closest('[data-j]');if(j){jumpTo=j.dataset.j;if(location.hash==='#services'){e.preventDefault();route()}}});
+addEventListener('hashchange',route);addEventListener('resize',movePill);
+$('#menu').addEventListener('click',()=>{const o=$('#links').classList.toggle('open');$('#menu').setAttribute('aria-expanded',o)});
+addEventListener('scroll',()=>$('#nav').classList.toggle('sc',scrollY>8),{passive:true});
+route();document.fonts&&document.fonts.ready.then(movePill);
+}
 </script>
-
-<script src="animations.js?v=2" defer></script>
 </body>
 </html>
