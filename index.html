@@ -81,15 +81,11 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.0
 .lead{font-size:clamp(14px,1.03vw,13.07px);color:var(--mut);max-width:34em;margin:0 0 30px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:13px;color:var(--mut)}.trust span::before{content:"✓ ";color:var(--tc)}
 .fade{opacity:0;animation:fi .9s var(--ease) forwards;animation-delay:var(--d)}@keyframes fi{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-.stage{position:relative;aspect-ratio:1/1.08;max-height:480px}
-.ring-art{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.ring-shadow{fill:#000;opacity:.3;filter:blur(2px)}
-.ring-a,.ring-b{animation:ringdrift 10s ease-in-out infinite alternate}
-.ring-b{animation-delay:.4s}
+.stage{position:relative;aspect-ratio:1/1.08;max-height:480px;background:radial-gradient(ellipse 70% 65% at 55% 35%,#2E2013 0%,rgba(46,32,19,0) 70%)}
+.ring-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;opacity:0;animation:ringfade 1s var(--ease) .2s forwards,ringdrift 10s ease-in-out 1.2s infinite alternate}
+@keyframes ringfade{to{opacity:1}}
 @keyframes ringdrift{to{transform:translateY(-6px)}}
-.ring-thread{stroke-dasharray:600;stroke-dashoffset:600;animation:dr 1.4s var(--ease) 2.3s forwards}
-@keyframes dr{to{stroke-dashoffset:0}}
-@media(prefers-reduced-motion:reduce){.ring-a,.ring-b{animation:none}.ring-thread{stroke-dashoffset:0;animation:none}}
+@media(prefers-reduced-motion:reduce){.ring-photo{animation:ringfade .3s linear forwards}}
 .t{border-radius:8px;animation:tile .9s var(--ease) both;animation-delay:calc(.4s + var(--i)*.035s);transition:background .8s,border-radius .8s}
 @keyframes tile{from{opacity:0;transform:scale(.4) rotate(-12deg)}to{opacity:1;transform:none}}
 .t.q1{border-radius:8px 100% 8px 8px}.t.q2{border-radius:8px 8px 8px 100%}.t.q3{border-radius:100% 8px 8px 8px}.t.q4{border-radius:8px 8px 100% 8px}.t.fl{animation:flip .9s var(--ease) both;animation-delay:0s}@keyframes flip{50%{transform:rotateY(90deg) scale(.9)}}
@@ -117,40 +113,7 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.0
   <div class="trust fade" style="--d:1.45s"><span>Fixed scope, fixed price</span><span>You own everything</span><span>Working software in 3 months</span></div>
  </div>
  <div class="stage" aria-hidden="true">
-  <svg class="ring-art" viewBox="0 0 420 460" preserveAspectRatio="xMidYMid meet">
-   <defs>
-    <radialGradient id="ringGlow" cx="55%" cy="35%" r="75%">
-     <stop offset="0%" stop-color="#2E2013"/>
-     <stop offset="100%" stop-color="#0B0805" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="ringSheenA" x1="0" y1="0" x2="1" y2="1">
-     <stop offset="0" stop-color="#5A8A89"/>
-     <stop offset="1" stop-color="#284A49"/>
-    </linearGradient>
-    <linearGradient id="ringSheenB" x1="0" y1="1" x2="1" y2="0">
-     <stop offset="0" stop-color="#F0BE92"/>
-     <stop offset="1" stop-color="#C26838"/>
-    </linearGradient>
-   </defs>
-   <rect width="420" height="460" fill="url(#ringGlow)"/>
-   <ellipse class="ring-shadow" cx="208" cy="396" rx="148" ry="26"/>
-   <g class="ring-a">
-    <g transform="rotate(-16 208 222)">
-     <ellipse cx="208" cy="222" rx="176" ry="94" fill="none" stroke="url(#ringSheenA)" stroke-width="62"/>
-     <ellipse cx="208" cy="222" rx="176" ry="94" fill="none" stroke="#C26838" stroke-width="62" stroke-dasharray="44 28"/>
-     <ellipse cx="208" cy="222" rx="176" ry="94" fill="none" stroke="#1B2F2E" stroke-width="2" opacity=".5"/>
-     <ellipse cx="208" cy="222" rx="143" ry="74" fill="none" stroke="#F4F1EA" stroke-width="1.5" opacity=".25"/>
-    </g>
-   </g>
-   <g class="ring-b">
-    <g transform="rotate(22 188 266)">
-     <ellipse cx="188" cy="266" rx="122" ry="63" fill="none" stroke="#1B2F2E" stroke-width="46"/>
-     <ellipse cx="188" cy="266" rx="122" ry="63" fill="none" stroke="url(#ringSheenB)" stroke-width="46" stroke-dasharray="32 21" stroke-dashoffset="16"/>
-     <ellipse cx="188" cy="266" rx="122" ry="63" fill="none" stroke="#F4F1EA" stroke-width="1.2" opacity=".2"/>
-    </g>
-   </g>
-   <path class="ring-thread" d="M150 96 C 230 110, 170 230, 260 300" fill="none" stroke="#E7AC71" stroke-width="2"/>
-  </svg>
+  <img class="ring-photo" src="work/hero-ring.webp?v=1" alt="">
   <div class="glass g1"><small><span class="dot"></span>LIVE · SUN 02:04 AM</small><b>New lead qualified on WhatsApp</b><p>Routed to ERP as an opportunity. Follow-up scheduled.</p></div>
   <div class="glass g2"><small>MONDAY REPORT</small><b>Revenue, with its source</b><div class="bars"><i style="--h:34%;--i:0"></i><i style="--h:52%;--i:1"></i><i style="--h:40%;--i:2"></i><i style="--h:66%;--i:3"></i><i style="--h:58%;--i:4"></i><i style="--h:80%;--i:5"></i><i style="--h:100%;--i:6"></i></div></div>
   <span class="chip" style="right:6%;top:4%;--d:2.7s">ERP</span><span class="chip" style="left:8%;bottom:34%;--d:2.9s">AI Automation</span><span class="chip" style="right:10%;top:46%;--d:3.1s">Marketing</span>
