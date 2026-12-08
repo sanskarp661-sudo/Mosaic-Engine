@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The ERPNext HR and Payroll module: attendance, leave and salary structure | Mosaic Engine</title>
+<meta name="description" content="Setting up HR so payroll runs itself each month — attendance sources, leave policies, salary structures and the order that avoids a mid-month fire-fight.">
+<link rel="canonical" href="https://mosaicengine.in/blog/erpnext-hr-payroll.html">
+<meta property="og:title" content="The ERPNext HR and Payroll module: attendance, leave and salary structure">
+<meta property="og:description" content="Setting up HR so payroll runs itself each month — attendance sources, leave policies, salary structures and the order that avoids a mid-month fire-fight.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mosaicengine.in/blog/erpnext-hr-payroll.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="The ERPNext HR and Payroll module: attendance, leave and salary structure">
+<meta name="twitter:description" content="Setting up HR so payroll runs itself each month — attendance sources, leave policies, salary structures and the order that avoids a mid-month fire-fight.">
+<link rel="icon" href="../favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../styles-evolve.css?v=17">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The ERPNext HR and Payroll module: attendance, leave and salary structure", "description": "Setting up HR so payroll runs itself each month — attendance sources, leave policies, salary structures and the order that avoids a mid-month fire-fight.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Organization", "name": "Mosaic Engine", "url": "https://mosaicengine.in/"}, "publisher": {"@type": "Organization", "name": "Mosaic Engine", "logo": {"@type": "ImageObject", "url": "https://mosaicengine.in/apple-touch-icon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mosaicengine.in/blog/erpnext-hr-payroll.html"}, "articleSection": "ERPNext Guides", "inLanguage": "en-IN", "about": "ERPNext"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mosaicengine.in/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mosaicengine.in/blog/"}, {"@type": "ListItem", "position": 3, "name": "The ERPNext HR and Payroll module: attendance, leave and salary structure", "item": "https://mosaicengine.in/blog/erpnext-hr-payroll.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="../index.html" aria-label="Mosaic Engine home"><img class="brand-mark" src="../brand-icon.svg?v=1" alt="" width="33" height="28"><span>mosaic engine</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="../services.html">Services</a>
+      <a href="../work.html">Work</a>
+      <a href="../about.html">About</a>
+      <a href="index.html" aria-current="page">Blog</a>
+      <a class="nav-cta" href="../contact.html">Book the audit</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+  <p class="breadcrumbs"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">Blog</a> &rsaquo; ERPNext Guides</p>
+  <h1 style="max-width:22ch">The ERPNext HR and Payroll module: attendance, leave and salary structure</h1>
+  <p class="lead">Setting up HR so payroll runs itself each month — attendance sources, leave policies, salary structures and the order that avoids a mid-month fire-fight.</p>
+  <div class="post-meta">
+    <span class="card-tag">ERPNext Guides</span>
+    <span>By Mosaic Engine</span>
+    <span>30 November 2026</span>
+    <span>7 min read</span>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:var(--s-5)"><div class="wrap">
+  <div class="article-layout">
+    <div class="prose">
+<p>HR in ERPNext is deceptively simple to switch on and surprisingly easy to set up in the wrong order. Get the masters right once, and payroll becomes a once-a-month button click instead of a spreadsheet exercise.</p><h3>1. Employees and the structures they belong to</h3><p>Create Department, Designation and Employee Grade before employee records — they drive approval chains and salary structure assignment later. Each Employee record should carry a correct joining date and reporting manager; both affect leave allocation and approval routing.</p><h3>2. Holiday lists and shifts</h3><p>Build a Holiday List per location — Gurugram and a branch office rarely share every public holiday. Shift Type records define working hours and grace periods if you're tracking biometric or app-based attendance.</p><h3>3. Attendance — pick one source of truth</h3><p>Attendance can come from a biometric device integration, a mobile check-in app, or manual marking. Whichever you choose, make it the single source — mixing methods is how payroll disputes start.</p><h3>4. Leave policy and allocation</h3><p>Define Leave Types (earned, sick, casual) and a Leave Policy that bundles them, then assign it to employees or grades. Run Leave Allocation at the start of the year or let it auto-allocate — either way, do it before anyone applies for leave.</p><h3>5. Salary structure, assigned top-down</h3><p>Build Salary Structures with earnings and deductions as formulas where possible (so a basic-percentage HRA updates itself if basic changes), then assign a structure to each employee with their specific base pay. Statutory components — PF, ESI, professional tax — have standard components you enable rather than rebuild.</p><h3>6. Running payroll</h3><ol><li>Create a Payroll Entry for the period and department.</li><li>Review the auto-generated salary slips before submitting — this is where attendance and leave finally meet pay.</li><li>Submit to post the accounting entries and generate bank payment files.</li></ol><div class="tip"><b>Run a parallel month first:</b> process one payroll cycle alongside your old method before cutting over fully, and compare the numbers line by line.</div>
+    </div>
+    <aside>
+      <div class="side-box inverted">
+        <h4>Want this set up for you?</h4>
+        <p style="color:#C7DAD8;font-size:0.9375rem">We implement ERPNext end to end &mdash; fixed scope, fixed price, working software in 3 months.</p>
+        <a class="btn" href="../contact.html">Book the audit</a>
+      </div>
+      <div class="side-box">
+        <h4>Keep reading</h4>
+        <div class="related-list">
+<a href="erpnext-setup-order.html">Setting up ERPNext from zero: the order that saves you a rework</a>
+<a href="erpnext-data-import.html">Moving your data into ERPNext with the Data Import tool</a>
+<a href="erpnext-whatsapp-leads.html">How a WhatsApp enquiry can land in ERPNext as a lead — automatically</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div></section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-brand-name">mosaic engine</p>
+        <p style="font-size:var(--t-small);color:var(--slate);max-width:34ch">We build what your business runs on. Gurugram, Haryana.</p>
+        <div class="social" aria-label="Follow Mosaic Engine">
+          <a href="https://www.linkedin.com/company/mosaic-engine/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://wa.me/918827040680" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:info@mosaicengine.in">Email</a>
+        </div>
+      </div>
+      <div><h4>Services</h4><ul>
+        <li><a href="../web-development.html">Web development</a></li>
+        <li><a href="../app-development.html">App development</a></li>
+        <li><a href="../erpnext-implementation.html">ERP solutions</a></li>
+        <li><a href="../digital-marketing.html">Digital marketing</a></li>
+        <li><a href="../ai-automation.html">AI automation</a></li>
+      </ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../work.html">Work</a></li>
+        <li><a href="index.html">Blog</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
+        <li><a href="../terms.html">Terms</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Mosaic Engine</span>
+      <span>info@mosaicengine.in &middot; +91 88270 40680</span>
+    </div>
+  </div>
+</footer>
+<script src="../animations.js?v=2" defer></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The ERPNext Projects module: tasks, timesheets and billing by project | Mosaic Engine</title>
+<meta name="description" content="Running client work or internal initiatives through ERPNext — tasks and dependencies, timesheets that become invoices, and budgets that catch overruns early.">
+<link rel="canonical" href="https://mosaicengine.in/blog/erpnext-projects-module.html">
+<meta property="og:title" content="The ERPNext Projects module: tasks, timesheets and billing by project">
+<meta property="og:description" content="Running client work or internal initiatives through ERPNext — tasks and dependencies, timesheets that become invoices, and budgets that catch overruns early.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mosaicengine.in/blog/erpnext-projects-module.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="The ERPNext Projects module: tasks, timesheets and billing by project">
+<meta name="twitter:description" content="Running client work or internal initiatives through ERPNext — tasks and dependencies, timesheets that become invoices, and budgets that catch overruns early.">
+<link rel="icon" href="../favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../styles-evolve.css?v=17">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The ERPNext Projects module: tasks, timesheets and billing by project", "description": "Running client work or internal initiatives through ERPNext — tasks and dependencies, timesheets that become invoices, and budgets that catch overruns early.", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "Mosaic Engine", "url": "https://mosaicengine.in/"}, "publisher": {"@type": "Organization", "name": "Mosaic Engine", "logo": {"@type": "ImageObject", "url": "https://mosaicengine.in/apple-touch-icon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mosaicengine.in/blog/erpnext-projects-module.html"}, "articleSection": "ERPNext Guides", "inLanguage": "en-IN", "about": "ERPNext"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mosaicengine.in/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mosaicengine.in/blog/"}, {"@type": "ListItem", "position": 3, "name": "The ERPNext Projects module: tasks, timesheets and billing by project", "item": "https://mosaicengine.in/blog/erpnext-projects-module.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="../index.html" aria-label="Mosaic Engine home"><img class="brand-mark" src="../brand-icon.svg?v=1" alt="" width="33" height="28"><span>mosaic engine</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="../services.html">Services</a>
+      <a href="../work.html">Work</a>
+      <a href="../about.html">About</a>
+      <a href="index.html" aria-current="page">Blog</a>
+      <a class="nav-cta" href="../contact.html">Book the audit</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+  <p class="breadcrumbs"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">Blog</a> &rsaquo; ERPNext Guides</p>
+  <h1 style="max-width:22ch">The ERPNext Projects module: tasks, timesheets and billing by project</h1>
+  <p class="lead">Running client work or internal initiatives through ERPNext — tasks and dependencies, timesheets that become invoices, and budgets that catch overruns early.</p>
+  <div class="post-meta">
+    <span class="card-tag">ERPNext Guides</span>
+    <span>By Mosaic Engine</span>
+    <span>8 December 2026</span>
+    <span>6 min read</span>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:var(--s-5)"><div class="wrap">
+  <div class="article-layout">
+    <div class="prose">
+<p>For a services business, the Projects module is often the second thing to set up after Accounts — it's where billable hours turn into invoices, and where "are we making money on this client" gets an actual answer instead of a guess.</p><h3>Project and Task structure</h3><p>A Project holds a budget, a billing type (fixed cost or per-hour) and a timeline; Tasks break it into trackable pieces, each with an owner, dependencies and its own progress percentage that rolls up to the project level automatically.</p><h3>Timesheets — the connective tissue</h3><p>Team members log hours against a Task through a Timesheet. This single habit feeds three things at once: the project's actual-cost-to-date, the resource's utilisation report, and — for billable work — the draft Sales Invoice.</p><h3>Billing straight from timesheets</h3><p>For time-and-material engagements, ERPNext can generate a Sales Invoice directly from submitted timesheets, carrying over hours and the billing rate set on the project or employee. This removes the monthly ritual of reconstructing hours from memory or a separate spreadsheet.</p><h3>Budgets and the warning before the overrun</h3><p>Set a budget on the Project (or by cost centre) and ERPNext can warn or block further spending once actual costs approach it — useful on fixed-price work where every unbilled hour is a margin that's quietly disappearing.</p><h3>What to watch on the Gantt and Kanban views</h3><ul><li>Tasks with no owner — the most common reason a project stalls without anyone noticing.</li><li>Dependencies that push the end date further than anyone's told the client.</li><li>Actual hours tracking far above estimated hours on a single task — usually the first sign of scope creep.</li></ul><div class="tip"><b>Make timesheets the habit, not the afterthought.</b> Projects reporting is only as honest as the timesheets behind it — if logging hours is a Friday-afternoon chore, the numbers will always be approximate.</div>
+    </div>
+    <aside>
+      <div class="side-box inverted">
+        <h4>Want this set up for you?</h4>
+        <p style="color:#C7DAD8;font-size:0.9375rem">We implement ERPNext end to end &mdash; fixed scope, fixed price, working software in 3 months.</p>
+        <a class="btn" href="../contact.html">Book the audit</a>
+      </div>
+      <div class="side-box">
+        <h4>Keep reading</h4>
+        <div class="related-list">
+<a href="erpnext-setup-order.html">Setting up ERPNext from zero: the order that saves you a rework</a>
+<a href="erpnext-data-import.html">Moving your data into ERPNext with the Data Import tool</a>
+<a href="erpnext-whatsapp-leads.html">How a WhatsApp enquiry can land in ERPNext as a lead — automatically</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div></section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-brand-name">mosaic engine</p>
+        <p style="font-size:var(--t-small);color:var(--slate);max-width:34ch">We build what your business runs on. Gurugram, Haryana.</p>
+        <div class="social" aria-label="Follow Mosaic Engine">
+          <a href="https://www.linkedin.com/company/mosaic-engine/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://wa.me/918827040680" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:info@mosaicengine.in">Email</a>
+        </div>
+      </div>
+      <div><h4>Services</h4><ul>
+        <li><a href="../web-development.html">Web development</a></li>
+        <li><a href="../app-development.html">App development</a></li>
+        <li><a href="../erpnext-implementation.html">ERP solutions</a></li>
+        <li><a href="../digital-marketing.html">Digital marketing</a></li>
+        <li><a href="../ai-automation.html">AI automation</a></li>
+      </ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../work.html">Work</a></li>
+        <li><a href="index.html">Blog</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
+        <li><a href="../terms.html">Terms</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Mosaic Engine</span>
+      <span>info@mosaicengine.in &middot; +91 88270 40680</span>
+    </div>
+  </div>
+</footer>
+<script src="../animations.js?v=2" defer></script>
+</body>
+</html>

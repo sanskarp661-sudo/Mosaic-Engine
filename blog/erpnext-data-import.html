@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving your data into ERPNext with the Data Import tool | Mosaic Engine</title>
+<meta name="description" content="Spreadsheets of customers, items and suppliers can go in cleanly — if you test small, use the official template and read the import log.">
+<link rel="canonical" href="https://mosaicengine.in/blog/erpnext-data-import.html">
+<meta property="og:title" content="Moving your data into ERPNext with the Data Import tool">
+<meta property="og:description" content="Spreadsheets of customers, items and suppliers can go in cleanly — if you test small, use the official template and read the import log.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mosaicengine.in/blog/erpnext-data-import.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Moving your data into ERPNext with the Data Import tool">
+<meta name="twitter:description" content="Spreadsheets of customers, items and suppliers can go in cleanly — if you test small, use the official template and read the import log.">
+<link rel="icon" href="../favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../styles-evolve.css?v=17">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Moving your data into ERPNext with the Data Import tool", "description": "Spreadsheets of customers, items and suppliers can go in cleanly — if you test small, use the official template and read the import log.", "datePublished": "2026-09-21", "dateModified": "2026-09-21", "author": {"@type": "Organization", "name": "Mosaic Engine", "url": "https://mosaicengine.in/"}, "publisher": {"@type": "Organization", "name": "Mosaic Engine", "logo": {"@type": "ImageObject", "url": "https://mosaicengine.in/apple-touch-icon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mosaicengine.in/blog/erpnext-data-import.html"}, "articleSection": "ERPNext Guides", "inLanguage": "en-IN", "about": "ERPNext"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mosaicengine.in/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mosaicengine.in/blog/"}, {"@type": "ListItem", "position": 3, "name": "Moving your data into ERPNext with the Data Import tool", "item": "https://mosaicengine.in/blog/erpnext-data-import.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="../index.html" aria-label="Mosaic Engine home"><img class="brand-mark" src="../brand-icon.svg?v=1" alt="" width="33" height="28"><span>mosaic engine</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="../services.html">Services</a>
+      <a href="../work.html">Work</a>
+      <a href="../about.html">About</a>
+      <a href="index.html" aria-current="page">Blog</a>
+      <a class="nav-cta" href="../contact.html">Book the audit</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+  <p class="breadcrumbs"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">Blog</a> &rsaquo; ERPNext Guides</p>
+  <h1 style="max-width:22ch">Moving your data into ERPNext with the Data Import tool</h1>
+  <p class="lead">Spreadsheets of customers, items and suppliers can go in cleanly — if you test small, use the official template and read the import log.</p>
+  <div class="post-meta">
+    <span class="card-tag">ERPNext Guides</span>
+    <span>By Mosaic Engine</span>
+    <span>21 September 2026</span>
+    <span>7 min read</span>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:var(--s-5)"><div class="wrap">
+  <div class="article-layout">
+    <div class="prose">
+<p>ERPNext ships with a <b>Data Import</b> tool that handles most migrations without any code. Used carefully it saves days; used carelessly it creates hundreds of duplicates.</p>
+<h3>Start from the template, not your own sheet</h3><p>Open Data Import, choose the document type (for example Item or Customer) and download the template. Select only the columns you need, plus every mandatory one. Paste your data into that template instead of uploading your old export directly.</p>
+<h3>Insert or update — choose deliberately</h3><p>The tool can <b>insert new records</b> or <b>update existing records</b>. For updates, keep the record ID (the name column) so ERPNext knows which record to change.</p>
+<h3>Clean before you import</h3><ul><li>Remove duplicates and trailing spaces in names.</li><li>Make sure linked values already exist — an item group, territory or UOM in your sheet must match a record in ERPNext exactly.</li><li>Use one date format throughout.</li></ul>
+<h3>Test with ten rows</h3><p>Import a small sample first, check the records it created, then run the full file. The import log lists every failed row with the reason, so you can fix and re-import only those.</p>
+<div class="tip"><b>Order matters:</b> import parents before children — item groups before items, customer groups and territories before customers, chart of accounts before anything financial.</div>
+    </div>
+    <aside>
+      <div class="side-box inverted">
+        <h4>Want this set up for you?</h4>
+        <p style="color:#C7DAD8;font-size:0.9375rem">We implement ERPNext end to end &mdash; fixed scope, fixed price, working software in 3 months.</p>
+        <a class="btn" href="../contact.html">Book the audit</a>
+      </div>
+      <div class="side-box">
+        <h4>Keep reading</h4>
+        <div class="related-list">
+<a href="erpnext-setup-order.html">Setting up ERPNext from zero: the order that saves you a rework</a>
+<a href="erpnext-whatsapp-leads.html">How a WhatsApp enquiry can land in ERPNext as a lead — automatically</a>
+<a href="erpnext-accounts-gst.html">The ERPNext Accounts module: chart of accounts, GST and reconciliation</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div></section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-brand-name">mosaic engine</p>
+        <p style="font-size:var(--t-small);color:var(--slate);max-width:34ch">We build what your business runs on. Gurugram, Haryana.</p>
+        <div class="social" aria-label="Follow Mosaic Engine">
+          <a href="https://www.linkedin.com/company/mosaic-engine/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://wa.me/918827040680" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:info@mosaicengine.in">Email</a>
+        </div>
+      </div>
+      <div><h4>Services</h4><ul>
+        <li><a href="../web-development.html">Web development</a></li>
+        <li><a href="../app-development.html">App development</a></li>
+        <li><a href="../erpnext-implementation.html">ERP solutions</a></li>
+        <li><a href="../digital-marketing.html">Digital marketing</a></li>
+        <li><a href="../ai-automation.html">AI automation</a></li>
+      </ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../work.html">Work</a></li>
+        <li><a href="index.html">Blog</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
+        <li><a href="../terms.html">Terms</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Mosaic Engine</span>
+      <span>info@mosaicengine.in &middot; +91 88270 40680</span>
+    </div>
+  </div>
+</footer>
+<script src="../animations.js?v=2" defer></script>
+</body>
+</html>

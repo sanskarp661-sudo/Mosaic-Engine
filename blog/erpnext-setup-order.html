@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setting up ERPNext from zero: the order that saves you a rework | Mosaic Engine</title>
+<meta name="description" content="Most messy ERPNext setups come from doing the right steps in the wrong order. Here is the sequence we follow on every implementation.">
+<link rel="canonical" href="https://mosaicengine.in/blog/erpnext-setup-order.html">
+<meta property="og:title" content="Setting up ERPNext from zero: the order that saves you a rework">
+<meta property="og:description" content="Most messy ERPNext setups come from doing the right steps in the wrong order. Here is the sequence we follow on every implementation.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mosaicengine.in/blog/erpnext-setup-order.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Setting up ERPNext from zero: the order that saves you a rework">
+<meta name="twitter:description" content="Most messy ERPNext setups come from doing the right steps in the wrong order. Here is the sequence we follow on every implementation.">
+<link rel="icon" href="../favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../styles-evolve.css?v=17">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Setting up ERPNext from zero: the order that saves you a rework", "description": "Most messy ERPNext setups come from doing the right steps in the wrong order. Here is the sequence we follow on every implementation.", "datePublished": "2026-09-14", "dateModified": "2026-09-14", "author": {"@type": "Organization", "name": "Mosaic Engine", "url": "https://mosaicengine.in/"}, "publisher": {"@type": "Organization", "name": "Mosaic Engine", "logo": {"@type": "ImageObject", "url": "https://mosaicengine.in/apple-touch-icon.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mosaicengine.in/blog/erpnext-setup-order.html"}, "articleSection": "ERPNext Guides", "inLanguage": "en-IN", "about": "ERPNext"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mosaicengine.in/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mosaicengine.in/blog/"}, {"@type": "ListItem", "position": 3, "name": "Setting up ERPNext from zero: the order that saves you a rework", "item": "https://mosaicengine.in/blog/erpnext-setup-order.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="../index.html" aria-label="Mosaic Engine home"><img class="brand-mark" src="../brand-icon.svg?v=1" alt="" width="33" height="28"><span>mosaic engine</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="../services.html">Services</a>
+      <a href="../work.html">Work</a>
+      <a href="../about.html">About</a>
+      <a href="index.html" aria-current="page">Blog</a>
+      <a class="nav-cta" href="../contact.html">Book the audit</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+  <p class="breadcrumbs"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">Blog</a> &rsaquo; ERPNext Guides</p>
+  <h1 style="max-width:22ch">Setting up ERPNext from zero: the order that saves you a rework</h1>
+  <p class="lead">Most messy ERPNext setups come from doing the right steps in the wrong order. Here is the sequence we follow on every implementation.</p>
+  <div class="post-meta">
+    <span class="card-tag">ERPNext Guides</span>
+    <span>By Mosaic Engine</span>
+    <span>14 September 2026</span>
+    <span>9 min read</span>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:var(--s-5)"><div class="wrap">
+  <div class="article-layout">
+    <div class="prose">
+<p>ERPNext is flexible, which is exactly why a rushed setup hurts later. Masters created before their parents exist, opening balances entered as ordinary transactions, and items without proper groups all come back as cleanup work. This is the order we use.</p>
+<h3>1. Company, currency and fiscal year</h3><p>Run the setup wizard carefully: company name, abbreviation, default currency and the first fiscal year. The company abbreviation is added to account and warehouse names, so choose it once and keep it short.</p>
+<h3>2. Chart of accounts</h3><p>Start from the standard chart for your country and adjust it before any transaction is posted. Add the bank and cash accounts you actually use, and map tax accounts. Restructuring accounts after invoices exist is painful.</p>
+<h3>3. Warehouses and stock settings</h3><p>Create one warehouse per physical location (and separate ones for things like work-in-progress or rejected goods if you need them). Decide your valuation method — FIFO or Moving Average — in Stock Settings before stock moves.</p>
+<h3>4. Item groups, UOMs and price lists</h3><p>Build the item group tree first, check your units of measure and conversion factors, then create selling and buying price lists. These are the parents every item will hang from.</p>
+<h3>5. Items, customers and suppliers</h3><p>Now import masters in bulk (see our Data Import guide). Set customer groups, territories and supplier groups so reports make sense from day one.</p>
+<h3>6. Opening balances — the right way</h3><ul><li>Use the <b>Opening Invoice Creation Tool</b> for unpaid customer and supplier invoices.</li><li>Use <b>Stock Reconciliation</b> (purpose: Opening Stock) for quantities and values on hand.</li><li>Post remaining ledger balances with an opening Journal Entry.</li></ul>
+<div class="tip"><b>Tip:</b> Pick a cut-off date, freeze the old system on that date, and enter every opening balance as of that day. Mixed dates are the most common reason trial balances refuse to match.</div>
+<h3>7. Users, roles and permissions — last</h3><p>Invite users only once the data is in place, give them roles that match their job, and restrict by company or warehouse with User Permissions where needed. Then train on real data, not a demo.</p>
+    </div>
+    <aside>
+      <div class="side-box inverted">
+        <h4>Want this set up for you?</h4>
+        <p style="color:#C7DAD8;font-size:0.9375rem">We implement ERPNext end to end &mdash; fixed scope, fixed price, working software in 3 months.</p>
+        <a class="btn" href="../contact.html">Book the audit</a>
+      </div>
+      <div class="side-box">
+        <h4>Keep reading</h4>
+        <div class="related-list">
+<a href="erpnext-data-import.html">Moving your data into ERPNext with the Data Import tool</a>
+<a href="erpnext-whatsapp-leads.html">How a WhatsApp enquiry can land in ERPNext as a lead — automatically</a>
+<a href="erpnext-accounts-gst.html">The ERPNext Accounts module: chart of accounts, GST and reconciliation</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div></section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-brand-name">mosaic engine</p>
+        <p style="font-size:var(--t-small);color:var(--slate);max-width:34ch">We build what your business runs on. Gurugram, Haryana.</p>
+        <div class="social" aria-label="Follow Mosaic Engine">
+          <a href="https://www.linkedin.com/company/mosaic-engine/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://wa.me/918827040680" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:info@mosaicengine.in">Email</a>
+        </div>
+      </div>
+      <div><h4>Services</h4><ul>
+        <li><a href="../web-development.html">Web development</a></li>
+        <li><a href="../app-development.html">App development</a></li>
+        <li><a href="../erpnext-implementation.html">ERP solutions</a></li>
+        <li><a href="../digital-marketing.html">Digital marketing</a></li>
+        <li><a href="../ai-automation.html">AI automation</a></li>
+      </ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../work.html">Work</a></li>
+        <li><a href="index.html">Blog</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
+        <li><a href="../terms.html">Terms</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Mosaic Engine</span>
+      <span>info@mosaicengine.in &middot; +91 88270 40680</span>
+    </div>
+  </div>
+</footer>
+<script src="../animations.js?v=2" defer></script>
+</body>
+</html>
