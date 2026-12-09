@@ -5,43 +5,43 @@
 Contact: info@mosaicengine.in, WhatsApp +91 88270 40680. Service area: Gurugram, Delhi NCR, India (remote-friendly).
 
 ## Services
-- [Website development](https://mosaicengine.in/web-development.html)
-- [App development](https://mosaicengine.in/app-development.html)
-- [ERPNext implementation](https://mosaicengine.in/erpnext-implementation.html): setup, data migration, custom modules, India GST compliance
-- [Digital marketing](https://mosaicengine.in/digital-marketing.html)
-- [AI automation](https://mosaicengine.in/ai-automation.html): WhatsApp lead qualification, workflow automation, reporting
+- [Website development](https://mosaicengine.in/web-development)
+- [App development](https://mosaicengine.in/app-development)
+- [ERPNext implementation](https://mosaicengine.in/erpnext-implementation): setup, data migration, custom modules, India GST compliance
+- [Digital marketing](https://mosaicengine.in/digital-marketing)
+- [AI automation](https://mosaicengine.in/ai-automation): WhatsApp lead qualification, workflow automation, reporting
 
 ## Company
-- [About](https://mosaicengine.in/about.html)
-- [Work / case studies](https://mosaicengine.in/work.html)
-- [Contact / book an audit](https://mosaicengine.in/contact.html)
+- [About](https://mosaicengine.in/about)
+- [Work / case studies](https://mosaicengine.in/work)
+- [Contact / book an audit](https://mosaicengine.in/contact)
 
 ## ERPNext blog: module guides, tips and Q&A
 Original documentation written from real ERPNext implementations, not copied from other sources.
 
 ### ERPNext Guides
-- [Setting up ERPNext from zero: the order that saves you a rework](https://mosaicengine.in/blog/erpnext-setup-order.html): Most messy ERPNext setups come from doing the right steps in the wrong order. Here is the sequence we follow on every implementation.
-- [Moving your data into ERPNext with the Data Import tool](https://mosaicengine.in/blog/erpnext-data-import.html): Spreadsheets of customers, items and suppliers can go in cleanly — if you test small, use the official template and read the import log.
-- [How a WhatsApp enquiry can land in ERPNext as a lead — automatically](https://mosaicengine.in/blog/erpnext-whatsapp-leads.html): The flow behind “qualified in seconds, any hour”: from a WhatsApp message to a Lead your sales team can act on.
-- [The ERPNext Accounts module: chart of accounts, GST and reconciliation](https://mosaicengine.in/blog/erpnext-accounts-gst.html): How the Accounts module actually fits together in India — tax templates, GSTIN setup, e-invoicing and the reconciliation habit that keeps your books honest.
-- [The ERPNext HR and Payroll module: attendance, leave and salary structure](https://mosaicengine.in/blog/erpnext-hr-payroll.html): Setting up HR so payroll runs itself each month — attendance sources, leave policies, salary structures and the order that avoids a mid-month fire-fight.
-- [The ERPNext Selling and CRM module: from lead to sales invoice](https://mosaicengine.in/blog/erpnext-selling-crm.html): The full path a customer takes through ERPNext — Lead, Opportunity, Quotation, Sales Order, Delivery Note, Invoice — and where each handoff actually earns its keep.
-- [The ERPNext Manufacturing module: BOM, Work Orders and Job Cards](https://mosaicengine.in/blog/erpnext-manufacturing.html): How a product gets built inside ERPNext — bills of materials, work orders, job cards on the shop floor, and the subcontracting option most teams miss.
-- [The ERPNext Projects module: tasks, timesheets and billing by project](https://mosaicengine.in/blog/erpnext-projects-module.html): Running client work or internal initiatives through ERPNext — tasks and dependencies, timesheets that become invoices, and budgets that catch overruns early.
+- [Setting up ERPNext from zero: the order that saves you a rework](https://mosaicengine.in/blog/erpnext-setup-order): Most messy ERPNext setups come from doing the right steps in the wrong order. Here is the sequence we follow on every implementation.
+- [Moving your data into ERPNext with the Data Import tool](https://mosaicengine.in/blog/erpnext-data-import): Spreadsheets of customers, items and suppliers can go in cleanly — if you test small, use the official template and read the import log.
+- [How a WhatsApp enquiry can land in ERPNext as a lead — automatically](https://mosaicengine.in/blog/erpnext-whatsapp-leads): The flow behind “qualified in seconds, any hour”: from a WhatsApp message to a Lead your sales team can act on.
+- [The ERPNext Accounts module: chart of accounts, GST and reconciliation](https://mosaicengine.in/blog/erpnext-accounts-gst): How the Accounts module actually fits together in India — tax templates, GSTIN setup, e-invoicing and the reconciliation habit that keeps your books honest.
+- [The ERPNext HR and Payroll module: attendance, leave and salary structure](https://mosaicengine.in/blog/erpnext-hr-payroll): Setting up HR so payroll runs itself each month — attendance sources, leave policies, salary structures and the order that avoids a mid-month fire-fight.
+- [The ERPNext Selling and CRM module: from lead to sales invoice](https://mosaicengine.in/blog/erpnext-selling-crm): The full path a customer takes through ERPNext — Lead, Opportunity, Quotation, Sales Order, Delivery Note, Invoice — and where each handoff actually earns its keep.
+- [The ERPNext Manufacturing module: BOM, Work Orders and Job Cards](https://mosaicengine.in/blog/erpnext-manufacturing): How a product gets built inside ERPNext — bills of materials, work orders, job cards on the shop floor, and the subcontracting option most teams miss.
+- [The ERPNext Projects module: tasks, timesheets and billing by project](https://mosaicengine.in/blog/erpnext-projects-module): Running client work or internal initiatives through ERPNext — tasks and dependencies, timesheets that become invoices, and budgets that catch overruns early.
 
 ### ERPNext Q&A
-- [ERPNext Q&A: the questions every business owner asks us first](https://mosaicengine.in/blog/erpnext-qa-owners.html): Is it really free? Does it handle GST? Can my team use it on a phone? Straight answers to the first-meeting questions.
-- [ERPNext Q&A: manufacturing, branches and inventory](https://mosaicengine.in/blog/erpnext-qa-operations.html): Answers to the operational questions: multi-branch stock, batches and serial numbers, bills of materials and approvals.
+- [ERPNext Q&A: the questions every business owner asks us first](https://mosaicengine.in/blog/erpnext-qa-owners): Is it really free? Does it handle GST? Can my team use it on a phone? Straight answers to the first-meeting questions.
+- [ERPNext Q&A: manufacturing, branches and inventory](https://mosaicengine.in/blog/erpnext-qa-operations): Answers to the operational questions: multi-branch stock, batches and serial numbers, bills of materials and approvals.
 
 ### ERPNext Tips & Tricks
-- [10 ERPNext tips that quietly save hours every week](https://mosaicengine.in/blog/erpnext-tips-hours.html): Built-in features most teams never switch on — from the search bar to recurring invoices and saved reports.
-- [5 ERPNext mistakes we fix most often](https://mosaicengine.in/blog/erpnext-tips-mistakes.html): Cancelled-and-amended chaos, missing user permissions, and customisations nobody uses — and how to avoid them.
+- [10 ERPNext tips that quietly save hours every week](https://mosaicengine.in/blog/erpnext-tips-hours): Built-in features most teams never switch on — from the search bar to recurring invoices and saved reports.
+- [5 ERPNext mistakes we fix most often](https://mosaicengine.in/blog/erpnext-tips-mistakes): Cancelled-and-amended chaos, missing user permissions, and customisations nobody uses — and how to avoid them.
 
 ### AI Automation
-- [What “working at 2am on a Sunday” actually means for a small business](https://mosaicengine.in/blog/ai-whatsapp-2am.html): Automation isn’t about replacing your team. It is about the enquiries, follow-ups and reports that fall through the gaps between shifts.
+- [What “working at 2am on a Sunday” actually means for a small business](https://mosaicengine.in/blog/ai-whatsapp-2am): Automation isn’t about replacing your team. It is about the enquiries, follow-ups and reports that fall through the gaps between shifts.
 
 ### Web & Marketing
-- [One action per page: why your website should do less](https://mosaicengine.in/blog/one-action-per-page.html): Pages that ask visitors to do five things usually get none of them done. How we design around a single clear action.
+- [One action per page: why your website should do less](https://mosaicengine.in/blog/one-action-per-page): Pages that ask visitors to do five things usually get none of them done. How we design around a single clear action.
 
 ### Business Systems
-- [The hidden cost of re-typing: finding the leaks in your week](https://mosaicengine.in/blog/cost-of-retyping.html): A simple exercise to see where your team acts as the integration between tools — the starting point of every audit we run.
+- [The hidden cost of re-typing: finding the leaks in your week](https://mosaicengine.in/blog/cost-of-retyping): A simple exercise to see where your team acts as the integration between tools — the starting point of every audit we run.

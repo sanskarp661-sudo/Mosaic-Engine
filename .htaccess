@@ -1,0 +1,22 @@
+# Don't expose raw directory listings (e.g. /assets/ or /blog/ with no index).
+Options -Indexes
+
+RewriteEngine On
+
+# Collapse index.html (or bare "index") to its directory root, so the
+# homepage and the blog hub only ever have one canonical URL ("/" and
+# "/blog/"), never an extra "/index" or "/blog/index" duplicate.
+RewriteCond %{THE_REQUEST} \s/+(.*)index(\.html)?[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# Any other .html URL requested directly -> permanent redirect to the
+# clean, extensionless version (so bookmarks/old links/search results
+# converge on one canonical URL instead of creating duplicates).
+RewriteCond %{THE_REQUEST} \s/+(.+)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# Internally serve the matching .html file for a clean URL, without
+# changing what's shown in the address bar.
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^(.*)$ $1.html [L]
